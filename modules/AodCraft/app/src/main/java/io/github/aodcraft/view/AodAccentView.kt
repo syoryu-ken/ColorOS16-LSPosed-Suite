@@ -115,6 +115,9 @@ class AodAccentView @JvmOverloads constructor(
     }
 
     init {
+        if (id == NO_ID) {
+            id = generateViewId()
+        }
         setBackgroundColor(Color.TRANSPARENT)
         isClickable = false
         isFocusable = false

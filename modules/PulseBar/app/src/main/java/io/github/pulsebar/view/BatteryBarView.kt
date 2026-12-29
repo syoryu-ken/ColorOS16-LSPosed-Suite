@@ -89,6 +89,9 @@ class BatteryBarView @JvmOverloads constructor(
     }
 
     init {
+        if (id == NO_ID) {
+            id = generateViewId()
+        }
         tag = VIEW_TAG
         isClickable = false
         isFocusable = false

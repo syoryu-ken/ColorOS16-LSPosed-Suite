@@ -2,14 +2,14 @@
 
 面向 **一加 Ace 5 Pro（PKR110）· ColorOS 16（Android 16 / API 36）· 官方 LSPosed 2.2.1（libxposed API 102）** 打造的开源美化与效率模块合集。
 
-- 📦 **全部已签名 APK 与急救包直链总览**：[**Releases → v1.0.0**](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/releases/tag/v1.0.0) 或浏览 [`apk-releases` 分支](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/tree/apk-releases)
+- 📦 **全部已签名 APK 与急救包直链总览**：[**Releases → v1.0.1（修复安全模式崩溃）**](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/releases/tag/v1.0.1) 或浏览 [`apk-releases` 分支](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/tree/apk-releases)
 - 🔐 **全量校验清单**：[SHA256SUMS.txt](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/SHA256SUMS.txt)
 
 ---
 
 ## ⭐ 推荐装机方案（手机浏览器点下方链接直接下载）
 
-1. **下载 [`ColorOSNova-v1.0.0-signed.apk`](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/ColorOSNova-v1.0.0-signed.apk)**（11.16 MiB · **星辰美学 6 合 1 终极美化合集**）
+1. **下载 [`ColorOSNova-v1.0.1-signed.apk`](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/ColorOSNova-v1.0.1-signed.apk)**（11.16 MiB · **星辰美学 6 合 1 终极美化合集**）
    - 完整合并 **明暗双壁纸（DualWall）+ 灵动状态栏（PulseBar）+ 曲面极光（EdgeAura）+ 毛玻璃美学（GlassDock）+ 灵动小白条（LiquidNav）+ 禅意锁屏（LockZen）**。
    - 已完成全套 P0/P1 实机安全加固（`system_server` 异步日志防 Watchdog、OLED AOD 五道防发灰熔断、LTPO 120Hz 空载保护、多用户隔离、去全局 View Hook）。
    - 作用域：`system`、`com.android.systemui`、`com.android.launcher`（模块声明 `staticScope=true`，LSPosed 自动带出）。
@@ -23,7 +23,7 @@
 
 ---
 
-## 📦 全量 18 个模块一键直链（全部通过 352/352 单元测试与 v3 签名校验）
+## 📦 全量 18 个模块一键直链（全部通过 353/353 单元测试与 v3 签名校验）
 
 ### 专项便捷 / 体验增强模块（10 个，按需选装）
 | 模块 | 作用域 | 简介 | 手机直链下载 |
@@ -35,17 +35,17 @@
 | **FloatDock** | `systemui` | 6.78 寸大屏左右边缘轻滑 6 扇区毛玻璃快捷轮盘 | [FloatDock-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/FloatDock-v1.0.0-signed.apk) |
 | **ScreenTone** | `system`, `systemui` | 深夜超暗暖色护眼滤镜（70% 安全上限）+ 按 App 显示策略 + 原生磁贴 | [ScreenTone-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/ScreenTone-v1.0.0-signed.apk) |
 | **KeyForge** | `system`, `systemui` | 电源键双击/三击自定义（扫一扫/付款码/手电筒）+ 音量±组合键 | [KeyForge-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/KeyForge-v1.0.0-signed.apk) |
-| **AodCraft** | `systemui` | 息屏显示日/夜亮度、充电进度环与铭文、5 分钟防烧屏微移 | [AodCraft-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/AodCraft-v1.0.0-signed.apk) |
-| **NetPulse** | `systemui` | 状态栏上下行双行网速、零流量隐身、峰值变色、息屏零唤醒 | [NetPulse-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/NetPulse-v1.0.0-signed.apk) |
+| **AodCraft** | `systemui` | 息屏显示日/夜亮度、充电进度环与铭文、5 分钟防烧屏微移 | [AodCraft-v1.0.1-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/AodCraft-v1.0.1-signed.apk) |
+| **NetPulse** | `systemui` | 状态栏上下行双行网速、零流量隐身、峰值变色、息屏零唤醒 | [NetPulse-v1.0.1-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/NetPulse-v1.0.1-signed.apk) |
 | **SnapBoost** | `system`, `systemui` | 截屏自动复制原图到剪贴板、静音快门、系统分享菜单净化 | [SnapBoost-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/SnapBoost-v1.0.0-signed.apk) |
 
 ### 独立美化模块（6 个，与 `ColorOSNova` 二选一）
 - **DualWall（明暗双壁纸）**：[DualWall-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/DualWall-v1.0.0-signed.apk)
-- **PulseBar（灵动状态栏）**：[PulseBar-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/PulseBar-v1.0.0-signed.apk)
-- **EdgeAura（曲面极光）**：[EdgeAura-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/EdgeAura-v1.0.0-signed.apk)
+- **PulseBar（灵动状态栏）**：[PulseBar-v1.0.1-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/PulseBar-v1.0.1-signed.apk)
+- **EdgeAura（曲面极光）**：[EdgeAura-v1.0.1-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/EdgeAura-v1.0.1-signed.apk)
 - **GlassDock（毛玻璃美学）**：[GlassDock-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/GlassDock-v1.0.0-signed.apk)
 - **LiquidNav（灵动小白条）**：[LiquidNav-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/LiquidNav-v1.0.0-signed.apk)
-- **LockZen（禅意锁屏）**：[LockZen-v1.0.0-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/LockZen-v1.0.0-signed.apk)
+- **LockZen（禅意锁屏）**：[LockZen-v1.0.1-signed.apk](https://github.com/syoryu-ken/ColorOS16-LSPosed-Suite/raw/apk-releases/LockZen-v1.0.1-signed.apk)
 
 ---
 

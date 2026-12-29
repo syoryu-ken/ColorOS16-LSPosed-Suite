@@ -223,10 +223,15 @@ internal class PulseBarEngine(private val xposed: XposedInterface) {
             )
         }
 
-        container.addView(bar, lp)
-        bar.bringToFront()
-        batteryBars.add(bar)
-        NovaLog.i(FEATURE, "Injected BatteryBarView into ${container.javaClass.name} (total=${batteryBars.size})")
+        io.github.colorosnova.core.NovaReflectionUtil.ensureUniqueViewId(bar, container)
+        runCatching {
+            container.addView(bar, lp)
+            bar.bringToFront()
+            batteryBars.add(bar)
+            NovaLog.i(FEATURE, "Injected BatteryBarView into ${container.javaClass.name} (total=${batteryBars.size}, id=${bar.id})")
+        }.onFailure { err ->
+            NovaLog.w(FEATURE, "Failed injecting BatteryBarView into ${container.javaClass.name}: ${err.message}")
+        }
     }
 
     fun onStatusBarConfigurationChanged(view: View) {

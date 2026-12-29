@@ -229,10 +229,17 @@ internal class PulseBarEngine(private val xposed: XposedInterface) {
             )
         }
 
-        container.addView(bar, lp)
-        bar.bringToFront()
-        batteryBars.add(bar)
-        logInfo("Injected BatteryBarView into ${container.javaClass.name} (total tracked=${batteryBars.size})")
+        if (bar.id <= 0) {
+            bar.id = View.generateViewId()
+        }
+        runCatching {
+            container.addView(bar, lp)
+            bar.bringToFront()
+            batteryBars.add(bar)
+            logInfo("Injected BatteryBarView into ${container.javaClass.name} (total tracked=${batteryBars.size}, id=${bar.id})")
+        }.onFailure { err ->
+            logWarn("Failed injecting BatteryBarView into ${container.javaClass.name}: ${err.message}")
+        }
     }
 
     fun onStatusBarConfigurationChanged(view: View) {

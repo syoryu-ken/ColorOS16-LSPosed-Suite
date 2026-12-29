@@ -230,4 +230,49 @@ internal object NovaReflectionUtil {
         }
         return false
     }
+
+    /**
+     * Pure testable view ID resolver that guarantees a positive ID distinct from all
+     * existing sibling IDs, preventing Android 16 ConstraintSet.clone() crashes on
+     * View.NO_ID (-1) children inside ConstraintLayout hosts such as KeyguardRootView.
+     */
+    fun resolveUniqueViewId(
+        currentId: Int,
+        existingSiblingIds: Set<Int>,
+        generator: () -> Int
+    ): Int {
+        if (currentId > 0 && currentId !in existingSiblingIds) {
+            return currentId
+        }
+        var candidate = generator()
+        var attempts = 0
+        while ((candidate <= 0 || candidate in existingSiblingIds) && attempts < 64) {
+            candidate = generator()
+            attempts++
+        }
+        return if (candidate > 0) candidate else 0x00FE0001
+    }
+
+    /**
+     * Assigns a guaranteed positive, sibling-unique View ID before adding [view] into [host].
+     */
+    fun ensureUniqueViewId(view: View, host: android.view.ViewGroup? = null): Int {
+        val siblingIds = if (host != null && host.childCount > 0) {
+            HashSet<Int>(host.childCount).apply {
+                for (i in 0 until host.childCount) {
+                    val child = host.getChildAt(i)
+                    if (child != null && child !== view && child.id > 0) {
+                        add(child.id)
+                    }
+                }
+            }
+        } else {
+            emptySet()
+        }
+        val resolved = resolveUniqueViewId(view.id, siblingIds) { View.generateViewId() }
+        if (view.id != resolved) {
+            view.id = resolved
+        }
+        return resolved
+    }
 }

@@ -137,6 +137,9 @@ class NetSpeedView @JvmOverloads constructor(
     }
 
     init {
+        if (id == NO_ID) {
+            id = generateViewId()
+        }
         isClickable = false
         isFocusable = false
         importantForAccessibility = IMPORTANT_FOR_ACCESSIBILITY_NO

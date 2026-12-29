@@ -482,27 +482,31 @@ internal class LockZenEngine(
             trackUnique(trackedBanners, keeper)
 
             if (keeper.parent === host || isDescendantOf(keeper, host)) {
+                NovaReflectionUtil.ensureUniqueViewId(keeper, keeper.parent as? ViewGroup)
                 updateBannerView(keeper, animateChange = false)
                 return
             }
             if (keeperPriority >= priority) {
+                NovaReflectionUtil.ensureUniqueViewId(keeper, keeper.parent as? ViewGroup)
                 updateBannerView(keeper, animateChange = false)
                 return
             }
             (keeper.parent as? ViewGroup)?.removeView(keeper)
-            addBannerToHost(host, keeper, priority)
-            updateBannerView(keeper, animateChange = false)
-            NovaLog.i(FEATURE, "Upgraded ZenQuoteBannerView host to ${host.javaClass.simpleName} (priority=$priority)")
+            if (addBannerToHost(host, keeper, priority)) {
+                updateBannerView(keeper, animateChange = false)
+                NovaLog.i(FEATURE, "Upgraded ZenQuoteBannerView host to ${host.javaClass.simpleName} (priority=$priority, id=${keeper.id})")
+            }
             return
         }
 
         if (!config.moduleEnabled || !config.quoteEnabled) return
 
         val banner = ZenQuoteBannerView(host.context, previewMode = false)
-        addBannerToHost(host, banner, priority)
-        trackUnique(trackedBanners, banner)
-        updateBannerView(banner, animateChange = false)
-        NovaLog.i(FEATURE, "Injected ZenQuoteBannerView into ${host.javaClass.simpleName} (priority=$priority)")
+        if (addBannerToHost(host, banner, priority)) {
+            trackUnique(trackedBanners, banner)
+            updateBannerView(banner, animateChange = false)
+            NovaLog.i(FEATURE, "Injected ZenQuoteBannerView into ${host.javaClass.simpleName} (priority=$priority, id=${banner.id})")
+        }
     }
 
     private fun collectAllBanners(node: View, out: MutableList<ZenQuoteBannerView>) {
@@ -529,8 +533,9 @@ internal class LockZenEngine(
         return false
     }
 
-    private fun addBannerToHost(host: ViewGroup, banner: ZenQuoteBannerView, priority: Int) {
+    private fun addBannerToHost(host: ViewGroup, banner: ZenQuoteBannerView, priority: Int): Boolean {
         banner.setTag(HOST_PRIORITY_TAG_KEY, priority)
+        banner.setPadding(0, 0, 0, 0)
         val dm = host.resources.displayMetrics
         val dp = { value: Float ->
             TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, value, dm).roundToInt()
@@ -553,8 +558,13 @@ internal class LockZenEngine(
                     topMargin = dp(12f)
                     bottomMargin = dp(6f)
                 }
-                verticalChild.addView(banner, lp)
-                return
+                NovaReflectionUtil.ensureUniqueViewId(banner, verticalChild)
+                return runCatching {
+                    verticalChild.addView(banner, lp)
+                    true
+                }.onFailure { err ->
+                    NovaLog.w(FEATURE, "Failed adding banner to GridLayout child: ${err.message}")
+                }.getOrDefault(false)
             }
             val span = host.columnCount.coerceAtLeast(1)
             val glp = GridLayout.LayoutParams(
@@ -569,8 +579,13 @@ internal class LockZenEngine(
                 topMargin = dp(12f)
                 bottomMargin = dp(6f)
             }
-            host.addView(banner, glp)
-            return
+            NovaReflectionUtil.ensureUniqueViewId(banner, host)
+            return runCatching {
+                host.addView(banner, glp)
+                true
+            }.onFailure { err ->
+                NovaLog.w(FEATURE, "Failed adding banner to GridLayout host: ${err.message}")
+            }.getOrDefault(false)
         }
 
         val isConstraintLayout = NovaReflectionUtil.isInstanceOf(
@@ -593,7 +608,7 @@ internal class LockZenEngine(
             }
 
             isConstraintLayout -> {
-                buildConstraintLayoutParams(host, sideMargin, safeClockClearTopMargin)
+                buildConstraintLayoutParams(host, banner, sideMargin, safeClockClearTopMargin)
             }
 
             host is FrameLayout -> {
@@ -647,8 +662,16 @@ internal class LockZenEngine(
             }
         }
 
+        // CRITICAL: ConstraintLayout (e.g. Android 16 KeyguardRootView) runs ConstraintSet.clone()
+        // which fatally throws if ANY direct child has id == View.NO_ID (-1).
+        NovaReflectionUtil.ensureUniqueViewId(banner, host)
         // Preserve host's native clipChildren / clipToPadding (LZ-06).
-        host.addView(banner, lp)
+        return runCatching {
+            host.addView(banner, lp)
+            true
+        }.onFailure { err ->
+            NovaLog.w(FEATURE, "Failed adding banner to ${host.javaClass.simpleName}: ${err.message}")
+        }.getOrDefault(false)
     }
 
     private fun findVerticalLinearChild(parent: ViewGroup): LinearLayout? {
@@ -663,6 +686,7 @@ internal class LockZenEngine(
 
     private fun buildConstraintLayoutParams(
         host: ViewGroup,
+        banner: ZenQuoteBannerView,
         sideMargin: Int,
         topMarginPx: Int
     ): ViewGroup.LayoutParams {
@@ -673,28 +697,49 @@ internal class LockZenEngine(
                 host.javaClass.classLoader
             )
             val ctor = clpClass.getConstructor(Int::class.javaPrimitiveType, Int::class.javaPrimitiveType)
-            // Use MATCH_CONSTRAINT (0) horizontally so ConstraintLayout respects left/right margins (LZ-01).
             val lp = ctor.newInstance(
-                0,
+                ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT
             ) as ViewGroup.MarginLayoutParams
-            NovaReflectionUtil.setIntField(lp, "startToStart", 0)
-            NovaReflectionUtil.setIntField(lp, "endToEnd", 0)
-            NovaReflectionUtil.setIntField(lp, "topToTop", 0)
-            lp.leftMargin = sideMargin
-            lp.rightMargin = sideMargin
-            lp.topMargin = topMarginPx
+            val horizontalBound = applyHorizontalParentConstraints(lp)
+            val topBound = NovaReflectionUtil.setIntField(lp, "topToTop", 0)
+            if (horizontalBound) {
+                // Only use MATCH_CONSTRAINT (0) when horizontal constraints actually bound (R8-safe).
+                lp.width = 0
+                lp.leftMargin = sideMargin
+                lp.rightMargin = sideMargin
+                lp.marginStart = sideMargin
+                lp.marginEnd = sideMargin
+            } else {
+                lp.width = ViewGroup.LayoutParams.MATCH_PARENT
+            }
+            if (topBound) {
+                lp.topMargin = topMarginPx
+            }
+            if (!horizontalBound || !topBound) {
+                banner.setPadding(
+                    if (horizontalBound) 0 else sideMargin,
+                    if (topBound) 0 else topMarginPx,
+                    if (horizontalBound) 0 else sideMargin,
+                    0
+                )
+            }
             lp
         }.getOrElse {
+            banner.setPadding(sideMargin, topMarginPx, sideMargin, 0)
             ViewGroup.MarginLayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT
-            ).apply {
-                leftMargin = sideMargin
-                rightMargin = sideMargin
-                topMargin = topMarginPx
-            }
+            )
         }
+    }
+
+    private fun applyHorizontalParentConstraints(lp: Any): Boolean {
+        val startOk = NovaReflectionUtil.setIntField(lp, "startToStart", 0) ||
+            NovaReflectionUtil.setIntField(lp, "leftToLeft", 0)
+        val endOk = NovaReflectionUtil.setIntField(lp, "endToEnd", 0) ||
+            NovaReflectionUtil.setIntField(lp, "rightToRight", 0)
+        return startOk && endOk
     }
 
     private fun isClockContainerView(view: View): Boolean {

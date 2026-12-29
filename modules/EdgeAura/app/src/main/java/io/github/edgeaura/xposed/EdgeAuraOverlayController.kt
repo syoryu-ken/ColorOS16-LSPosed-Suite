@@ -82,9 +82,12 @@ internal class EdgeAuraOverlayController(
         )
 
         runCatching {
+            if (aura.id <= 0) {
+                aura.id = View.generateViewId()
+            }
             rootView.addView(aura, lp)
             rootAuraView = aura
-            logger("Attached EdgeAuraView into $sourceLabel (${rootView.width}x${rootView.height})")
+            logger("Attached EdgeAuraView into $sourceLabel (${rootView.width}x${rootView.height}, id=${aura.id})")
         }.onFailure { err ->
             logger("Root window attach failed for $sourceLabel: ${err.message}; will rely on WindowManager overlay")
         }

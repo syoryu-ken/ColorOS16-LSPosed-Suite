@@ -84,9 +84,10 @@ internal class EdgeAuraOverlayController(
         )
 
         runCatching {
+            NovaReflectionUtil.ensureUniqueViewId(aura, rootView)
             rootView.addView(aura, lp)
             rootAuraView = aura
-            logger("Attached fallback EdgeAuraView into $sourceLabel (${rootView.width}x${rootView.height})")
+            logger("Attached fallback EdgeAuraView into $sourceLabel (${rootView.width}x${rootView.height}, id=${aura.id})")
         }.onFailure { err ->
             logger("Root window attach failed for $sourceLabel: ${err.message}; using WindowManager overlay")
         }

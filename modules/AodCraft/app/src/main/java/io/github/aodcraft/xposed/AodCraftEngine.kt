@@ -285,6 +285,9 @@ internal class AodCraftEngine(private val xposed: XposedInterface) {
                 }
             }
 
+            if (view.id <= 0) {
+                view.id = View.generateViewId()
+            }
             val lp = createOverlayLayoutParams(host, config.widgetVerticalBiasPercent)
             host.addView(view, lp)
             accentViewRef = WeakReference(view)

@@ -12,8 +12,8 @@ android {
         applicationId = "io.github.netpulse"
         minSdk = 28
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -21,9 +21,9 @@ android {
     signingConfigs {
         create("release") {
             storeFile = file("release.keystore")
-            storePassword = System.getenv(\"KEYSTORE_PASSWORD\") ?: \"changeit\"
+            storePassword = System.getenv("KEYSTORE_PASSWORD") ?: "changeit"
             keyAlias = "netpulse"
-            keyPassword = System.getenv(\"KEY_PASSWORD\") ?: \"changeit\"
+            keyPassword = System.getenv("KEY_PASSWORD") ?: "changeit"
             enableV1Signing = true
             enableV2Signing = true
             enableV3Signing = true

@@ -135,6 +135,9 @@ class EdgeAuraView @JvmOverloads constructor(
     }
 
     init {
+        if (id == NO_ID) {
+            id = generateViewId()
+        }
         isClickable = false
         isFocusable = false
         isFocusableInTouchMode = false

@@ -43,6 +43,9 @@ class ZenQuoteBannerView(
     private var lastQuoteKey: String = ""
 
     init {
+        if (id == NO_ID) {
+            id = generateViewId()
+        }
         tag = VIEW_TAG
         orientation = VERTICAL
         gravity = Gravity.CENTER_HORIZONTAL

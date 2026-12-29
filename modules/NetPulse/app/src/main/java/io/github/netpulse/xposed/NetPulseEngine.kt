@@ -294,6 +294,9 @@ class NetPulseEngine(
 
         val safeIndex = adjustedIndex.coerceIn(0, targetParent.childCount)
         val lp = buildLayoutParams(targetParent)
+        if (speedView.id <= 0) {
+            speedView.id = View.generateViewId()
+        }
         runCatching {
             targetParent.addView(speedView, safeIndex, lp)
         }.onFailure { err ->

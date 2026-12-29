@@ -112,4 +112,29 @@ class CoreSubsystemTest {
         assertFalse(NovaReflectionUtil.isInstanceOf(child, "androidx.constraintlayout.widget.ConstraintLayout"))
         assertFalse(NovaReflectionUtil.isInstanceOf(null, ReflectionChild::class.java.name))
     }
+
+    @Test
+    fun resolveUniqueViewId_replaces_noId_zero_and_colliding_sibling_ids() {
+        var next = 100
+        val gen = { next++ }
+
+        // View.NO_ID (-1) must always become a positive ID
+        val fromNoId = NovaReflectionUtil.resolveUniqueViewId(-1, emptySet(), gen)
+        assertEquals(100, fromNoId)
+        assertTrue(fromNoId > 0)
+
+        // Zero / negative IDs must be replaced
+        val fromZero = NovaReflectionUtil.resolveUniqueViewId(0, emptySet(), gen)
+        assertEquals(101, fromZero)
+
+        // Sibling collision must advance generator until unique
+        val siblings = setOf(102, 103, 500)
+        val fromCollision = NovaReflectionUtil.resolveUniqueViewId(500, siblings, gen)
+        assertEquals(104, fromCollision)
+        assertFalse(fromCollision in siblings)
+
+        // Valid, non-colliding positive ID is preserved
+        val kept = NovaReflectionUtil.resolveUniqueViewId(777, siblings, gen)
+        assertEquals(777, kept)
+    }
 }

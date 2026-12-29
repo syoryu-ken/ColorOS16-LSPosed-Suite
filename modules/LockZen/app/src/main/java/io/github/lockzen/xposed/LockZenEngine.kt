@@ -462,7 +462,7 @@ internal class LockZenEngine(
             TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, value, dm).roundToInt()
         }
         val sideMargin = dp(20f)
-        val hostClassName = host.javaClass.name
+        val isConstraintLayout = isConstraintLayoutInstance(host)
 
         val lp: ViewGroup.LayoutParams = when {
             host is LinearLayout -> {
@@ -476,6 +476,10 @@ internal class LockZenEngine(
                     topMargin = dp(12f)
                     bottomMargin = dp(6f)
                 }
+            }
+
+            isConstraintLayout -> {
+                buildConstraintLayoutParams(host, banner, sideMargin, dp(280f))
             }
 
             host is FrameLayout -> {
@@ -518,10 +522,6 @@ internal class LockZenEngine(
                 }
             }
 
-            hostClassName.contains("ConstraintLayout") -> {
-                buildConstraintLayoutParams(host, sideMargin, dp(280f))
-            }
-
             else -> {
                 ViewGroup.MarginLayoutParams(
                     ViewGroup.LayoutParams.MATCH_PARENT,
@@ -534,16 +534,51 @@ internal class LockZenEngine(
             }
         }
 
-        host.clipChildren = false
-        host.clipToPadding = false
-        host.addView(banner, lp)
+        ensureUniqueViewId(banner, host)
+        runCatching {
+            host.addView(banner, lp)
+        }.onFailure { err ->
+            logWarn("Failed adding banner to ${host.javaClass.simpleName}: ${err.message}")
+        }
+    }
+
+    private fun isConstraintLayoutInstance(view: View): Boolean {
+        var cur: Class<*>? = view.javaClass
+        while (cur != null && cur != Any::class.java) {
+            if (cur.name == "androidx.constraintlayout.widget.ConstraintLayout" ||
+                cur.simpleName == "ConstraintLayout"
+            ) {
+                return true
+            }
+            cur = cur.superclass
+        }
+        return false
+    }
+
+    private fun ensureUniqueViewId(view: View, host: ViewGroup) {
+        val siblingIds = HashSet<Int>(host.childCount)
+        for (i in 0 until host.childCount) {
+            val child = host.getChildAt(i)
+            if (child != null && child !== view && child.id > 0) {
+                siblingIds.add(child.id)
+            }
+        }
+        var candidate = view.id
+        var attempts = 0
+        while ((candidate <= 0 || candidate in siblingIds) && attempts < 64) {
+            candidate = View.generateViewId()
+            attempts++
+        }
+        view.id = if (candidate > 0) candidate else 0x00FE0001
     }
 
     private fun buildConstraintLayoutParams(
         host: ViewGroup,
+        banner: ZenQuoteBannerView,
         sideMargin: Int,
         topMarginPx: Int
     ): ViewGroup.LayoutParams {
+        banner.setPadding(0, 0, 0, 0)
         return runCatching {
             val clpClass = Class.forName(
                 "androidx.constraintlayout.widget.ConstraintLayout\$LayoutParams",
@@ -556,22 +591,37 @@ internal class LockZenEngine(
                 ViewGroup.LayoutParams.WRAP_CONTENT
             ) as ViewGroup.MarginLayoutParams
             // ConstraintLayout.LayoutParams.PARENT_ID == 0
-            ReflectionUtil.setIntField(lp, "startToStart", 0)
-            ReflectionUtil.setIntField(lp, "endToEnd", 0)
-            ReflectionUtil.setIntField(lp, "topToTop", 0)
-            lp.leftMargin = sideMargin
-            lp.rightMargin = sideMargin
-            lp.topMargin = topMarginPx
+            val startOk = ReflectionUtil.setIntField(lp, "startToStart", 0) ||
+                ReflectionUtil.setIntField(lp, "leftToLeft", 0)
+            val endOk = ReflectionUtil.setIntField(lp, "endToEnd", 0) ||
+                ReflectionUtil.setIntField(lp, "rightToRight", 0)
+            val topOk = ReflectionUtil.setIntField(lp, "topToTop", 0)
+            val horizontalBound = startOk && endOk
+            if (horizontalBound) {
+                lp.width = 0
+                lp.leftMargin = sideMargin
+                lp.rightMargin = sideMargin
+                lp.marginStart = sideMargin
+                lp.marginEnd = sideMargin
+            }
+            if (topOk) {
+                lp.topMargin = topMarginPx
+            }
+            if (!horizontalBound || !topOk) {
+                banner.setPadding(
+                    if (horizontalBound) 0 else sideMargin,
+                    if (topOk) 0 else topMarginPx,
+                    if (horizontalBound) 0 else sideMargin,
+                    0
+                )
+            }
             lp
         }.getOrElse {
+            banner.setPadding(sideMargin, topMarginPx, sideMargin, 0)
             ViewGroup.MarginLayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT
-            ).apply {
-                leftMargin = sideMargin
-                rightMargin = sideMargin
-                topMargin = topMarginPx
-            }
+            )
         }
     }
 

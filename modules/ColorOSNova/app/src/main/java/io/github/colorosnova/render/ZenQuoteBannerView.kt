@@ -52,6 +52,9 @@ class ZenQuoteBannerView(
     private val screenLocBuf = IntArray(2)
 
     init {
+        if (id == NO_ID) {
+            id = generateViewId()
+        }
         tag = VIEW_TAG
         orientation = VERTICAL
         gravity = Gravity.CENTER_HORIZONTAL
@@ -248,8 +251,8 @@ class ZenQuoteBannerView(
         val screenH = resources.displayMetrics.heightPixels
         if (isAttachedToWindow && height > 0 && screenH > 0) {
             getLocationOnScreen(screenLocBuf)
-            val naturalTop = screenLocBuf[1].toFloat() - translationY
-            val naturalBottom = naturalTop + height.toFloat()
+            val naturalTop = screenLocBuf[1].toFloat() + paddingTop - translationY
+            val naturalBottom = screenLocBuf[1].toFloat() + height - paddingBottom - translationY
             val udfpsCeiling = (screenH - dp(UDFPS_SAFE_BOTTOM_MARGIN_DP)).toFloat()
             val topFloor = dp(48f).toFloat()
             val maxAllowedY = udfpsCeiling - naturalBottom
