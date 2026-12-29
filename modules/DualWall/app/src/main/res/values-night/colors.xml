@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed_primary">#9BCBFB</color>
+    <color name="surface_bg">#0F1218</color>
+    <color name="card_bg">#191E28</color>
+    <color name="slot_empty_bg">#222938</color>
+    <color name="status_ok_bg">#123422</color>
+    <color name="status_ok_fg">#79E0A7</color>
+    <color name="status_warn_bg">#3A290D</color>
+    <color name="status_warn_fg">#FFCC7A</color>
+    <color name="light_accent">#F59E0B</color>
+    <color name="dark_accent">#818CF8</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="divider_color">#283040</color>
+</resources>

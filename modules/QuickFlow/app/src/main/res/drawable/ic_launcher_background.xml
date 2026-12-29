@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#0F172A" android:offset="0.0" />
+                <item android:color="#1D4ED8" android:offset="0.55" />
+                <item android:color="#06B6D4" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Subtle flow wave arcs in background -->
+    <path
+        android:fillAlpha="0.14"
+        android:fillColor="#FFFFFF"
+        android:pathData="M-8,76 C22,52 54,92 116,58 L116,112 L-8,112 Z" />
+    <path
+        android:fillAlpha="0.10"
+        android:fillColor="#67E8F9"
+        android:pathData="M-10,32 C26,12 68,46 118,18 L118,0 L-10,0 Z" />
+</vector>

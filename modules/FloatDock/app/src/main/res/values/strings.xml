@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FloatDock</string>
+    <string name="app_subtitle">单手快捷轮盘</string>
+    <string name="module_description">单手快捷边缘悬浮扇形轮盘（LSPosed API 102），从屏幕左/右侧边缘向内滑动即可呼出 6 扇区毛玻璃快捷操作轮盘，支持息屏、手电筒、通知栏、截屏、静音、深浅色、切换上一应用与音量面板。</string>
+
+    <!-- Hero & Master Switch -->
+    <string name="master_switch_title">启用边缘轮盘</string>
+    <string name="master_switch_on">已开启 · 实时同步到 SystemUI</string>
+    <string name="master_switch_off">已暂停 · 边缘触发条已隐藏</string>
+
+    <!-- LSPosed Status Card -->
+    <string name="status_connected_running">模块运行正常</string>
+    <string name="status_connected_waiting">服务已连接 · 等待 SystemUI 激活</string>
+    <string name="status_connected_no_scope">未授权 SystemUI 作用域</string>
+    <string name="status_disconnected">未连接到 LSPosed 服务</string>
+    <string name="status_disconnected_hint">请在 LSPosed 管理器中启用 FloatDock 并勾选系统界面 (com.android.systemui)，随后软重启 SystemUI。</string>
+    <string name="status_scope_granted">作用域：com.android.systemui ✓</string>
+    <string name="status_scope_missing">作用域：未授权</string>
+    <string name="status_target_running">SystemUI 注入中</string>
+    <string name="status_target_idle">SystemUI 未加载</string>
+    <string name="btn_request_scope">授权作用域</string>
+    <string name="btn_restart_systemui">软重启 SystemUI</string>
+    <string name="btn_refresh_status">刷新</string>
+
+    <!-- Sandbox Card -->
+    <string name="section_sandbox_title">交互式轮盘实时体验</string>
+    <string name="section_sandbox_subtitle">直接按住下方画布边缘向内拖动，实时测试极角分区、中心取消区与当前主题参数</string>
+    <string name="sandbox_status_idle">等待边缘滑入</string>
+    <string name="sandbox_status_deadzone">中心取消区 · 松手取消</string>
+    <string name="sandbox_status_cancelled">已取消手势</string>
+    <string name="sandbox_status_sector">扇区 %1$d · %2$s</string>
+    <string name="sandbox_status_committed">已触发：%1$s</string>
+
+    <!-- 6-Slot Action Editor -->
+    <string name="section_slots_title">6 扇区快捷动作</string>
+    <string name="section_slots_subtitle">由上至下排列（扇区 1 → 6），左右手边缘自动保持对称；点击任意扇区更换动作</string>
+    <string name="btn_reset_slots">恢复默认</string>
+    <string name="picker_dialog_title">选择扇区 %1$d 动作</string>
+    <string name="picker_current_badge">当前</string>
+    <string name="slot_position_format">扇区 %1$d</string>
+
+    <!-- Edge & Handle Geometry -->
+    <string name="section_edge_title">边缘触发条设置</string>
+    <string name="section_edge_subtitle">自定义触发侧边、热区尺寸、垂直位置与透明隐身程度</string>
+    <string name="label_trigger_side">触发边缘</string>
+    <string name="side_left">左侧</string>
+    <string name="side_right">右侧</string>
+    <string name="side_both">双侧</string>
+    <string name="label_handle_width">热区宽度</string>
+    <string name="label_handle_height">触发条高度</string>
+    <string name="label_vertical_pos">垂直位置</string>
+    <string name="label_handle_alpha">视觉透明度</string>
+    <string name="value_dp_format">%1$d dp</string>
+    <string name="value_percent_format">%1$d%%</string>
+    <string name="value_alpha_hidden">0%%（全透明隐身）</string>
+
+    <!-- Wheel Appearance & Behavior -->
+    <string name="section_wheel_title">轮盘外观与交互</string>
+    <string name="section_wheel_subtitle">调整半圆轮盘半径、毛玻璃风格、震动反馈与横屏防误触</string>
+    <string name="label_wheel_radius">轮盘半径</string>
+    <string name="label_glass_style">毛玻璃主题</string>
+    <string name="glass_auto">跟随系统</string>
+    <string name="glass_dark">暗夜磨砂</string>
+    <string name="glass_light">极光浅玻</string>
+    <string name="label_haptic">扇区切换震动反馈</string>
+    <string name="desc_haptic">滑过不同扇区与松手触发时提供细腻触感</string>
+    <string name="label_hide_landscape">横屏时自动隐藏</string>
+    <string name="desc_hide_landscape">全屏横屏观影或游戏时自动收起边缘热区</string>
+
+    <!-- Dialogs & Actions -->
+    <string name="dialog_restart_title">软重启 SystemUI</string>
+    <string name="dialog_restart_message">将通过 Root 权限重启系统界面进程 (com.android.systemui)，屏幕会短暂黑屏约 1–2 秒并重新加载状态栏与悬浮轮盘。是否继续？</string>
+    <string name="dialog_confirm">确认</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_reset_all_title">恢复全部默认配置</string>
+    <string name="dialog_reset_all_message">将触发边缘、热区参数、轮盘外观与 6 个扇区动作全部重置为出厂推荐值。</string>
+    <string name="btn_reset_all">恢复全部默认配置</string>
+    <string name="msg_restarting_systemui">正在软重启 SystemUI…</string>
+    <string name="msg_restart_success">已发送 SystemUI 重启指令，等待系统界面重载</string>
+    <string name="msg_restart_failed">重启失败：%1$s</string>
+    <string name="msg_slots_reset">已恢复默认 6 扇区快捷动作</string>
+    <string name="msg_all_reset">已恢复全部默认配置</string>
+    <string name="footer_format">FloatDock v%1$s · LSPosed API 102 · Scope: com.android.systemui</string>
+</resources>

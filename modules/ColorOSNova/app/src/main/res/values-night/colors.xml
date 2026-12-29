@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_bg">#0B0F1A</color>
+    <color name="card_bg">#141B2D</color>
+    <color name="card_subtle_bg">#1B243B</color>
+    <color name="card_selected_bg">#222E54</color>
+    <color name="card_stroke">#26324E</color>
+    <color name="card_selected_stroke">#818CF8</color>
+
+    <color name="accent_primary">#818CF8</color>
+    <color name="accent_cyan">#22D3EE</color>
+    <color name="accent_violet">#C084FC</color>
+
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="divider_line">#222D45</color>
+
+    <color name="status_ok_bg">#123524</color>
+    <color name="status_ok_fg">#86EFAC</color>
+    <color name="status_warn_bg">#3B2609</color>
+    <color name="status_warn_fg">#FCD34D</color>
+
+    <color name="preview_fg_on_dark">#F8FAFC</color>
+    <color name="preview_fg_on_light">#111827</color>
+    <color name="preview_screen_dark">#0B0F1A</color>
+    <color name="preview_screen_light">#F8FAFC</color>
+    <color name="preview_skeleton_dark">#22304C</color>
+    <color name="preview_skeleton_light">#DCE3F0</color>
+
+    <color name="bottom_nav_bg">#111829</color>
+</resources>

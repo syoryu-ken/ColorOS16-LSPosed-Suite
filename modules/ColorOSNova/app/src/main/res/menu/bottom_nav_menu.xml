@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_overview"
+        android:icon="@drawable/ic_nav_overview"
+        android:title="@string/tab_overview" />
+    <item
+        android:id="@+id/nav_wallpaper"
+        android:icon="@drawable/ic_nav_wallpaper"
+        android:title="@string/tab_wallpaper" />
+    <item
+        android:id="@+id/nav_bars"
+        android:icon="@drawable/ic_nav_bars"
+        android:title="@string/tab_bars" />
+    <item
+        android:id="@+id/nav_auralock"
+        android:icon="@drawable/ic_nav_auralock"
+        android:title="@string/tab_auralock" />
+    <item
+        android:id="@+id/nav_glass"
+        android:icon="@drawable/ic_nav_glass"
+        android:title="@string/tab_glass" />
+</menu>

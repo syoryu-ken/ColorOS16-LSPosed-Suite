@@ -1,0 +1,4 @@
+-keep class io.github.appvault.xposed.AppVaultModule { *; }
+-keep class io.github.appvault.xposed.** { *; }
+-keep class io.github.appvault.model.** { *; }
+-dontwarn io.github.libxposed.**

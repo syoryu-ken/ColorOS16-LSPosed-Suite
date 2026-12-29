@@ -1,0 +1,6 @@
+id=colorosnova_rescue
+name=ColorOSNova & QuickFlow Rescue Helper
+version=v1.0.0
+versionCode=100
+author=ColorOSNova Suite
+description=Non-invasive boot-loop guard (3-strike safe rescue without touching system partitions) and one-tap Action button (SystemUI & Launcher restart + full suite diagnostic log snapshot) for ColorOSNova, QuickFlow, DualWall, PulseBar, EdgeAura, GlassDock, LiquidNav & LockZen on ColorOS 16 (OnePlus Ace 5 Pro).

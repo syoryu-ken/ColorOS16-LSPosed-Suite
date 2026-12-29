@@ -1,0 +1,4 @@
+-keep class io.github.autoclean.xposed.AutoCleanModule { *; }
+-keep class io.github.autoclean.xposed.** { *; }
+-keep class io.github.autoclean.model.** { *; }
+-dontwarn io.github.libxposed.**

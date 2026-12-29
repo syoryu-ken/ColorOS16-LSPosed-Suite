@@ -1,0 +1,5 @@
+-keep class io.github.aodcraft.xposed.AodCraftModule { *; }
+-keep class io.github.aodcraft.xposed.** { *; }
+-keep class io.github.aodcraft.model.** { *; }
+-keep class io.github.aodcraft.view.** { *; }
+-dontwarn io.github.libxposed.**

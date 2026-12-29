@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/tab_overview"
+        android:icon="@drawable/ic_nav_overview"
+        android:title="@string/nav_overview" />
+    <item
+        android:id="@+id/tab_gesture"
+        android:icon="@drawable/ic_nav_gesture"
+        android:title="@string/nav_gesture" />
+    <item
+        android:id="@+id/tab_window_zen"
+        android:icon="@drawable/ic_nav_window"
+        android:title="@string/nav_window_zen" />
+    <item
+        android:id="@+id/tab_tools"
+        android:icon="@drawable/ic_nav_tools"
+        android:title="@string/nav_tools" />
+</menu>

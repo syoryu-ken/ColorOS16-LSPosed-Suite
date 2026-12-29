@@ -1,0 +1,4 @@
+-keep class io.github.dualwall.xposed.DualWallModule { *; }
+-keep class io.github.dualwall.xposed.** { *; }
+-keep class io.github.dualwall.model.** { *; }
+-dontwarn io.github.libxposed.**

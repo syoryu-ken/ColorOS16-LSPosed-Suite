@@ -1,0 +1,5 @@
+-keep class io.github.floatdock.xposed.FloatDockModule { *; }
+-keep class io.github.floatdock.xposed.** { *; }
+-keep class io.github.floatdock.model.** { *; }
+-keep class io.github.floatdock.render.** { *; }
+-dontwarn io.github.libxposed.**

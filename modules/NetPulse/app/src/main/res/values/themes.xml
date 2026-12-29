@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NetPulse" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/np_primary</item>
+        <item name="colorOnPrimary">@color/np_on_primary</item>
+        <item name="colorPrimaryContainer">@color/np_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/np_on_primary_container</item>
+
+        <item name="colorSecondary">@color/np_secondary</item>
+        <item name="colorOnSecondary">@color/np_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/np_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/np_on_secondary_container</item>
+
+        <item name="android:colorBackground">@color/np_background</item>
+        <item name="colorSurface">@color/np_surface</item>
+        <item name="colorSurfaceVariant">@color/np_surface_variant</item>
+        <item name="colorOutline">@color/np_outline</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

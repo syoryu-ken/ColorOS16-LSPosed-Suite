@@ -1,0 +1,4 @@
+-keep class io.github.hapticcraft.xposed.HapticCraftModule { *; }
+-keep class io.github.hapticcraft.xposed.** { *; }
+-keep class io.github.hapticcraft.model.** { *; }
+-dontwarn io.github.libxposed.**

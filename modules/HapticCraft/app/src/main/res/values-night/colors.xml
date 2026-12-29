@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand palette (dark precision oscilloscope theme) -->
+    <color name="accent_primary">#818CF8</color>
+    <color name="accent_cyan">#38BDF8</color>
+    <color name="accent_on_primary">#0B1322</color>
+
+    <!-- Surfaces & cards -->
+    <color name="surface_bg">#0A101C</color>
+    <color name="card_bg">#121C2E</color>
+    <color name="card_subtle_bg">#162238</color>
+    <color name="card_selected_bg">#1E2B4A</color>
+    <color name="wf_selected_bg">#10304B</color>
+    <color name="divider_color">#25344E</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_tertiary">#64748B</color>
+
+    <!-- Status & scope badges -->
+    <color name="status_ok_bg">#0F2B22</color>
+    <color name="status_ok_fg">#6EE7B7</color>
+    <color name="pill_ok_bg">#143D30</color>
+
+    <color name="status_warn_bg">#2E2110</color>
+    <color name="status_warn_fg">#FCD34D</color>
+    <color name="pill_warn_bg">#423015</color>
+
+    <!-- Launcher icon base -->
+    <color name="ic_launcher_background">#0B1322</color>
+</resources>

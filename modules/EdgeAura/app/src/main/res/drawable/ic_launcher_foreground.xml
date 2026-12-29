@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft outer neon glow ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41,24 L67,24 A13,13 0 0,1 80,37 L80,71 A13,13 0 0,1 67,84 L41,84 A13,13 0 0,1 28,71 L28,37 A13,13 0 0,1 41,24 Z"
+        android:strokeAlpha="0.30"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="9">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="84"
+                android:endY="86"
+                android:startX="24"
+                android:startY="22"
+                android:type="linear">
+                <item android:color="#00F5FF" android:offset="0.0" />
+                <item android:color="#7B2FFF" android:offset="0.45" />
+                <item android:color="#FF2E93" android:offset="0.80" />
+                <item android:color="#00FFA3" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Core rounded-screen neon ring -->
+    <path
+        android:fillColor="#0C1120"
+        android:pathData="M41,24 L67,24 A13,13 0 0,1 80,37 L80,71 A13,13 0 0,1 67,84 L41,84 A13,13 0 0,1 28,71 L28,37 A13,13 0 0,1 41,24 Z"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="82"
+                android:endY="84"
+                android:startX="26"
+                android:startY="24"
+                android:type="linear">
+                <item android:color="#00F5FF" android:offset="0.0" />
+                <item android:color="#7B2FFF" android:offset="0.48" />
+                <item android:color="#FF2E93" android:offset="0.82" />
+                <item android:color="#00FFA3" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top punch-hole dot -->
+    <path
+        android:fillColor="#64FFDA"
+        android:pathData="M54,30 m-2.3,0 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0" />
+
+    <!-- Inner aurora sparkle star -->
+    <path
+        android:pathData="M54,43 C54.8,50.2 57.8,53.2 65,54 C57.8,54.8 54.8,57.8 54,65 C53.2,57.8 50.2,54.8 43,54 C50.2,53.2 53.2,50.2 54,43 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="65"
+                android:endY="65"
+                android:startX="43"
+                android:startY="43"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#00F5FF" android:offset="0.55" />
+                <item android:color="#FF2E93" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

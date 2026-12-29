@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer stylized eye silhouette -->
+    <path
+        android:fillColor="#1AFFF7EB"
+        android:pathData="M24,54 C32,39 42.5,33.5 54,33.5 C65.5,33.5 76,39 84,54 C76,69 65.5,74.5 54,74.5 C42.5,74.5 32,69 24,54 Z"
+        android:strokeColor="#FFF7EB"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.6" />
+
+    <!-- Iris ring -->
+    <path
+        android:fillColor="#241D2D"
+        android:pathData="M54,54m-13.5,0a13.5,13.5 0,1 1,27 0a13.5,13.5 0,1 1,-27 0"
+        android:strokeColor="#FFD28A"
+        android:strokeWidth="2.0" />
+
+    <!-- Left half: warm golden sun semicircle -->
+    <path
+        android:fillColor="#FFB444"
+        android:pathData="M54,43.5 A10.5,10.5 0 0,0 54,64.5 Z" />
+
+    <!-- Sun rays on left -->
+    <path
+        android:pathData="M41.5,54 L37.5,54 M44,47.2 L41,44.6 M44,60.8 L41,63.4"
+        android:strokeColor="#FFE2A8"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Right half: luminous amber crescent moon -->
+    <path
+        android:fillColor="#FFF0CF"
+        android:pathData="M56.2,44.2 A9.8,9.8 0 1,1 56.2,63.8 A7.2,7.2 0 1,0 56.2,44.2 Z" />
+
+    <!-- Subtle star sparkle near moon -->
+    <path
+        android:fillColor="#FFE5A8"
+        android:pathData="M71.5,43.5 L72.7,46.2 L75.4,47.4 L72.7,48.6 L71.5,51.3 L70.3,48.6 L67.6,47.4 L70.3,46.2 Z" />
+</vector>

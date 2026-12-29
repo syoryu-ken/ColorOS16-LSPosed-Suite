@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KeyForge 物理按键大师</string>
+    <string name="app_subtitle">物理按键双击 · 三击 · 音量组合快捷键</string>
+    <string name="module_description">基于 LSPosed API 102 的物理按键快捷键引擎：支持电源键双击/三击、音量+与音量-同时按手电筒/微信扫一扫/支付宝付款码/静音/深浅色/媒体控制/自定义应用，含紧急 SOS 保护与 SystemUI 悬浮反馈胶囊。</string>
+
+    <!-- Menu -->
+    <string name="menu_refresh">刷新状态</string>
+    <string name="menu_reset">恢复默认</string>
+
+    <!-- Hero Status Card -->
+    <string name="status_checking">正在检测 LSPosed 服务…</string>
+    <string name="status_active_full">LSPosed 服务已连接 · 双作用域就绪</string>
+    <string name="status_active_partial">LSPosed 已连接 · 请补充作用域</string>
+    <string name="status_inactive">LSPosed 未激活（离线配置模式）</string>
+    <string name="status_framework_inactive">请在 LSPosed 管理器中启用 KeyForge，并勾选“系统框架 (system)”与“系统界面 (com.android.systemui)”后重启设备。</string>
+    <string name="btn_request_scope">申请授权缺失作用域</string>
+    <string name="label_master_enable">启用物理按键引擎</string>
+    <string name="desc_master_enable">实时通过 RemotePreferences 同步至 system_server 与 SystemUI，无需重启生效</string>
+
+    <!-- Key Binding Sections -->
+    <string name="section_bindings">按键动作绑定</string>
+
+    <string name="title_double_power">电源键双击</string>
+    <string name="desc_double_power">快速连续按两次电源键触发（仅开启双击时零延迟触发）</string>
+
+    <string name="title_triple_power">电源键三击</string>
+    <string name="desc_triple_power">快速连续按三次电源键触发（与双击共存时自动延迟判定）</string>
+    <string name="label_triple_power_enable">启用电源键三击拦截</string>
+    <string name="label_protect_sos">保护 5 连按紧急呼叫 (SOS)</string>
+    <string name="desc_protect_sos">连续 4 次及以上急促按压电源键自动透传给系统紧急求助</string>
+
+    <string name="title_volume_chord">音量+ / 音量- 组合键</string>
+    <string name="desc_volume_chord">在判定窗口内同时按下音量加与音量减键触发</string>
+    <string name="label_volume_chord_enable">启用音量组合键拦截</string>
+    <string name="label_volume_anti_mistouch">防误触去抖 &amp; 音量回滚</string>
+    <string name="desc_volume_anti_mistouch">过滤按键微抖动，并在组合触发后自动回退首键产生的单格音量偏移</string>
+
+    <string name="btn_choose_action">选择动作</string>
+    <string name="btn_pick_custom_app">更换应用</string>
+
+    <!-- Interactive Tester Card -->
+    <string name="section_tester">交互式状态机测试台</string>
+    <string name="desc_tester">直接运行与 system_server 相同的 KeyActionStateMachine 引擎与当前配置，验证双击、三击、延迟判定、SOS 透传及音量组合窗口。</string>
+    <string name="btn_sim_power">电源键\nPOWER</string>
+    <string name="btn_sim_vol_up">音量 +\nVOL+</string>
+    <string name="btn_sim_vol_down">音量 -\nVOL-</string>
+    <string name="btn_demo_double">演示双击电源</string>
+    <string name="btn_demo_triple">演示三击电源</string>
+    <string name="btn_demo_chord">演示 Vol+Vol- 组合</string>
+    <string name="btn_clear_tester">重置状态机</string>
+    <string name="tester_idle_status">等待模拟按键输入… 可连续点击“电源键”或按住双音量键，也可点击下方一键演示。</string>
+    <string name="tester_waiting_triple">已捕获电源双击，正在等待 %1$dms 判定窗口内是否出现第 3 次点击…</string>
+    <string name="tester_log_empty">状态机事件日志将在此实时显示。</string>
+
+    <!-- Timing & Feedback Card -->
+    <string name="section_tuning">时序与反馈调优</string>
+    <string name="label_tap_timeout">电源连击判定窗口</string>
+    <string name="desc_tap_timeout">连续按压电源键之间的最大时间间隔（200ms ~ 500ms）</string>
+    <string name="label_chord_window">音量组合判定窗口</string>
+    <string name="desc_chord_window">音量+ 与音量- 先后按下的最大时间差（200ms ~ 500ms）</string>
+    <string name="label_haptic_feedback">清脆线性震动反馈</string>
+    <string name="desc_haptic_feedback">快捷键触发时调用系统触觉马达给出双击/组合差异化反馈</string>
+    <string name="label_systemui_hud">SystemUI 悬浮确认胶囊 (HUD)</string>
+    <string name="desc_systemui_hud">在屏幕顶部短暂浮现非侵入式提示胶囊，确认已执行动作</string>
+    <string name="label_screen_off_launch">息屏允许唤醒并拉起应用</string>
+    <string name="desc_screen_off_launch">关闭后，微信/支付宝/自定义应用仅在亮屏时拉起（手电筒与静音仍支持息屏盲操）</string>
+    <string name="label_hide_launcher_icon">隐藏桌面启动器图标</string>
+    <string name="desc_hide_launcher_icon">隐藏后仍可从 LSPosed 管理器模块列表点击进入本设置页</string>
+
+    <!-- Diagnostics Card -->
+    <string name="section_diagnostics">引擎遥测与诊断</string>
+    <string name="btn_load_root_diag">读取引擎日志 (Root)</string>
+    <string name="btn_clear_root_log">清空日志</string>
+    <string name="btn_restart_systemui">重启 SystemUI</string>
+    <string name="diag_placeholder">点击“读取引擎日志 (Root)”可查看 /data/system/keyforge/state.json 与 engine.log；普通配置同步无需 Root，由 LSPosed RemotePreferences 原生完成。</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_choose_action_title">选择 %1$s 动作</string>
+    <string name="dialog_pick_app_title">选择自定义目标应用</string>
+    <string name="hint_search_app">搜索应用名称或包名…</string>
+    <string name="btn_manual_package">手动输入包名</string>
+    <string name="dialog_manual_pkg_title">手动输入应用包名</string>
+    <string name="hint_manual_pkg">例如：com.tencent.mm</string>
+    <string name="error_invalid_package">包名格式无效，请输入如 com.example.app 格式</string>
+    <string name="dialog_reset_title">恢复默认配置？</string>
+    <string name="dialog_reset_message">将重置所有按键绑定、判定窗口与开关为推荐默认值，并同步至 LSPosed RemotePreferences。</string>
+    <string name="dialog_restart_systemui_title">确认重启 SystemUI？</string>
+    <string name="dialog_restart_systemui_message">将通过 Root 结束 com.android.systemui 进程以刷新悬浮胶囊 Hook，屏幕会短暂黑屏并回到锁屏界面。</string>
+    <string name="action_confirm">确认</string>
+    <string name="action_cancel">取消</string>
+</resources>

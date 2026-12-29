@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoClean 通知降噪黑匣子</string>
+    <string name="app_short_name">AutoClean</string>
+    <string name="app_subtitle">通知降噪黑匣子 · ColorOS 16</string>
+    <string name="module_description">LSPosed API 102 通知降噪与防撤回黑匣子：一键隐藏系统常驻提示、自定义关键词/正则丢弃或静默营销通知，并异步记录 250 条循环通知历史随时搜索恢复。</string>
+
+    <string name="tab_rules">降噪规则</string>
+    <string name="tab_blackbox">通知黑匣子</string>
+    <string name="tab_sandbox">沙盒与状态</string>
+
+    <string name="nag_usb_title">隐藏「正在通过 USB 调试」</string>
+    <string name="nag_usb_desc">拦截开发者选项连接电脑或无线调试时的系统常驻通知</string>
+
+    <string name="nag_ime_title">隐藏「选择输入法」常驻提示</string>
+    <string name="nag_ime_desc">屏蔽输入文字时在通知栏反复出现的切换键盘提醒</string>
+
+    <string name="nag_vpn_title">隐藏「VPN 已激活」系统常驻通知</string>
+    <string name="nag_vpn_desc">隐藏系统常驻 VPN 监控通知与状态栏 VPN 钥匙图标</string>
+
+    <string name="nag_bg_title">隐藏「应用正在后台/上层运行」系统红条提醒</string>
+    <string name="nag_bg_desc">拦截悬浮窗上层显示、后台运行与高耗电常驻警告</string>
+
+    <string name="nag_ota_title">隐藏「系统更新可用」小红点与常驻提醒</string>
+    <string name="nag_ota_desc">过滤 ColorOS OTA 新版本推送、夜间升级与红点提醒</string>
+</resources>

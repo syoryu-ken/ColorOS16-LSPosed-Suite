@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft ambient cyan outer ring glow -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,27 A27,27 0 1,1 53.99,27 Z"
+        android:strokeWidth="6.2"
+        android:strokeColor="#225CE1E6" />
+
+    <!-- Subtle dark-track ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,27 A27,27 0 1,1 53.99,27 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#2E3B56" />
+
+    <!-- Luminous AOD crescent-ring primary sweep arc (approx 285 deg) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,27 A27,27 0 1,1 28.6,63.2"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="28"
+                android:endY="74"
+                android:startX="54"
+                android:startY="27"
+                android:type="linear">
+                <item android:color="#5CE1E6" android:offset="0.0" />
+                <item android:color="#38BDF8" android:offset="0.52" />
+                <item android:color="#C084FC" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing arc tip node -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M54,24.6 A2.4,2.4 0 1,1 53.99,24.6 Z" />
+
+    <!-- Center luminous crescent moon -->
+    <path android:pathData="M58.8,39.2 A15.2,15.2 0 1,0 67.6,62.4 A12.2,12.2 0 1,1 58.8,39.2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="68"
+                android:endY="66"
+                android:startX="42"
+                android:startY="38"
+                android:type="linear">
+                <item android:color="#F0FDFA" android:offset="0.0" />
+                <item android:color="#5CE1E6" android:offset="0.55" />
+                <item android:color="#A78BFA" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Minimalist four-point star accent next to crescent -->
+    <path
+        android:fillColor="#5CE1E6"
+        android:pathData="M64,43 L65.2,46.2 L68.4,47.4 L65.2,48.6 L64,51.8 L62.8,48.6 L59.6,47.4 L62.8,46.2 Z" />
+</vector>

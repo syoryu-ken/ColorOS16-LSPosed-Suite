@@ -1,0 +1,5 @@
+-keep class io.github.pulsebar.xposed.PulseBarModule { *; }
+-keep class io.github.pulsebar.xposed.** { *; }
+-keep class io.github.pulsebar.model.** { *; }
+-keep class io.github.pulsebar.view.** { *; }
+-dontwarn io.github.libxposed.**

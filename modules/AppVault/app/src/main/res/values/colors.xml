@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#0D9488</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#CCFBF1</color>
+    <color name="brand_on_primary_container">#115E59</color>
+
+    <color name="surface_bg">#F4F7FA</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_card_elevated">#EDF2F7</color>
+    <color name="surface_stroke">#DCE5EE</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_tertiary">#64748B</color>
+
+    <color name="status_ok_bg">#D1FAE5</color>
+    <color name="status_ok_fg">#065F46</color>
+    <color name="status_warn_bg">#FEF3C7</color>
+    <color name="status_warn_fg">#92400E</color>
+
+    <color name="toggle_inactive_bg">#EFF4F9</color>
+    <color name="toggle_inactive_fg">#64748B</color>
+
+    <color name="toggle_privacy_bg">#CCFBF1</color>
+    <color name="toggle_privacy_fg">#0F766E</color>
+
+    <color name="toggle_awake_bg">#FEF3C7</color>
+    <color name="toggle_awake_fg">#B45309</color>
+
+    <color name="toggle_hz_bg">#DBEAFE</color>
+    <color name="toggle_hz_fg">#1D4ED8</color>
+
+    <color name="hero_card_start">#0F172A</color>
+    <color name="hero_card_end">#16324F</color>
+    <color name="hero_text_primary">#F8FAFC</color>
+    <color name="hero_text_secondary">#CBD5E1</color>
+    <color name="hero_accent">#5EEAD4</color>
+</resources>

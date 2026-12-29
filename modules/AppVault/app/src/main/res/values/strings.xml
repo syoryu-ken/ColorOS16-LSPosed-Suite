@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppVault</string>
+    <string name="app_subtitle">应用瞬启与隐私沙盒</string>
+    <string name="module_description">应用瞬启与隐私沙盒：最近任务缩略图隐私保护、分应用自动保持常亮与高刷 120Hz 解锁（LSPosed API 102）</string>
+
+    <string name="status_active_format">已激活 · %1$s %2$s (API %3$d)</string>
+    <string name="status_inactive">未激活 · 请在 LSPosed 启用模块</string>
+    <string name="status_scope_ready">作用域就绪：系统框架 + 系统界面</string>
+    <string name="status_scope_missing">作用域缺失：%1$s（点击下方补全）</string>
+    <string name="status_waiting_hint">请在 LSPosed 勾选本模块并确保包含「系统框架」与「系统界面」作用域，无需重启应用即可热同步规则。</string>
+    <string name="status_stats_format">隐私保护 %1$d · 屏幕常亮 %2$d · 高刷解锁 %3$d</string>
+
+    <string name="action_request_scope">一键补全作用域</string>
+    <string name="action_diagnostics">诊断日志</string>
+    <string name="action_show_system_apps">显示系统应用</string>
+    <string name="action_verbose_log">详细 Hook 日志</string>
+    <string name="action_hide_launcher_icon">隐藏桌面图标</string>
+    <string name="action_reset_rules">清空全部应用规则</string>
+
+    <string name="label_global_master">全局总开关</string>
+    <string name="label_global_master_desc">实时热同步至 system_server 与 SystemUI</string>
+
+    <string name="feature_privacy">隐私遮罩</string>
+    <string name="feature_keep_awake">保持常亮</string>
+    <string name="feature_refresh_rate">高刷解锁</string>
+
+    <string name="label_privacy_mode">最近任务保护模式</string>
+    <string name="label_default_hz">默认目标刷新率</string>
+    <string name="label_global_120hz">全局高刷模式（排除相机与输入法）</string>
+    <string name="label_quick_presets">快捷场景预设</string>
+
+    <string name="search_hint">搜索应用名称或包名…</string>
+    <string name="empty_app_list">未找到匹配的应用</string>
+    <string name="loading_apps">正在读取已安装应用…</string>
+
+    <string name="badge_system">系统</string>
+    <string name="badge_preset_uninstalled">预置</string>
+
+    <string name="dialog_rule_title">单应用策略配置</string>
+    <string name="dialog_rule_privacy_desc">在最近任务多任务卡片中隐藏或模糊敏感内容</string>
+    <string name="dialog_rule_awake_desc">前台显示该应用时自动注入 FLAG_KEEP_SCREEN_ON</string>
+    <string name="dialog_rule_hz_desc">解除 OEM 60Hz 限帧，优先申请高刷新率</string>
+    <string name="dialog_rule_hz_follow_global">跟随全局 (%1$dHz)</string>
+    <string name="dialog_save">保存</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_close">关闭</string>
+    <string name="dialog_copy">复制诊断信息</string>
+    <string name="dialog_clear_rule">清除此应用规则</string>
+    <string name="dialog_reset_title">确认清空全部规则？</string>
+    <string name="dialog_reset_message">将清空全部已配置的应用隐私、常亮和高刷规则（不影响全局开关）。</string>
+    <string name="dialog_reset_confirm">确认清空</string>
+    <string name="dialog_diagnostics_title">LSPosed 运行诊断</string>
+
+    <string name="toast_copied">已复制诊断信息到剪贴板</string>
+    <string name="toast_rules_cleared">已清空全部应用规则</string>
+    <string name="toast_launcher_hidden">已隐藏桌面图标，可从 LSPosed 模块列表打开</string>
+    <string name="toast_launcher_shown">已恢复桌面图标</string>
+</resources>

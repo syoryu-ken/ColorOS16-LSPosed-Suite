@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed_primary">#3B6CE2</color>
+    <color name="surface_bg">#F3F6FB</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_subtle_bg">#EEF3FA</color>
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="card_selected_stroke">#3B6CE2</color>
+    <color name="card_selected_bg">#EEF4FF</color>
+    <color name="status_ok_bg">#DCFCE7</color>
+    <color name="status_ok_fg">#15693A</color>
+    <color name="status_warn_bg">#FEF3C7</color>
+    <color name="status_warn_fg">#92400E</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#5B6578</color>
+    <color name="divider_color">#E5EAF2</color>
+    <color name="phone_bezel_outer">#1B2230</color>
+    <color name="phone_bezel_stroke">#39445B</color>
+    <color name="preview_light_bg">#F8FAFC</color>
+    <color name="preview_light_skeleton">#E2E8F0</color>
+    <color name="preview_dark_bg">#0B0F19</color>
+    <color name="preview_dark_skeleton">#1D2638</color>
+</resources>

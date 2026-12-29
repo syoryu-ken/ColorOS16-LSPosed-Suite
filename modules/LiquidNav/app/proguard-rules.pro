@@ -1,0 +1,5 @@
+-keep class io.github.liquidnav.xposed.LiquidNavModule { *; }
+-keep class io.github.liquidnav.xposed.** { *; }
+-keep class io.github.liquidnav.render.** { *; }
+-keep class io.github.liquidnav.model.** { *; }
+-dontwarn io.github.libxposed.**

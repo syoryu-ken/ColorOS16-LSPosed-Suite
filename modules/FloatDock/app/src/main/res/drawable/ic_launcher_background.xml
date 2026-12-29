@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path android:pathData="M0,0 H108 V108 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="98"
+                android:endY="102"
+                android:startX="10"
+                android:startY="6"
+                android:type="linear">
+                <item android:color="#081021" android:offset="0.0" />
+                <item android:color="#0F1F44" android:offset="0.58" />
+                <item android:color="#173164" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle radial aurora glow behind wheel -->
+    <path android:pathData="M18,54 A52,52 0 1,1 122,54 A52,52 0 1,1 18,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="70"
+                android:centerY="54"
+                android:gradientRadius="52"
+                android:type="radial">
+                <item android:color="#4038BDF8" android:offset="0.0" />
+                <item android:color="#1A2563EB" android:offset="0.55" />
+                <item android:color="#000B1221" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Architectural orbital ring accent -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,13 A41,41 0 0,0 70,95"
+        android:strokeAlpha="0.22"
+        android:strokeColor="#7DD3FC"
+        android:strokeWidth="1.2" />
+</vector>

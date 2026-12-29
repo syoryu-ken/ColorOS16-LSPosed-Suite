@@ -1,0 +1,4 @@
+-keep class io.github.volumepro.xposed.VolumeProModule { *; }
+-keep class io.github.volumepro.xposed.** { *; }
+-keep class io.github.volumepro.model.** { *; }
+-dontwarn io.github.libxposed.**

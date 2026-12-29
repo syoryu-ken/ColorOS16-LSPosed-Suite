@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.FloatDock" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/fd_primary</item>
+        <item name="colorOnPrimary">@color/fd_on_primary</item>
+        <item name="colorPrimaryContainer">@color/fd_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/fd_on_primary_container</item>
+
+        <item name="colorSecondary">@color/fd_secondary</item>
+        <item name="colorOnSecondary">@color/fd_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/fd_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/fd_on_secondary_container</item>
+
+        <item name="android:colorBackground">@color/fd_background</item>
+        <item name="colorSurface">@color/fd_surface</item>
+        <item name="colorOnSurface">@color/fd_text_primary</item>
+        <item name="colorSurfaceVariant">@color/fd_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/fd_text_secondary</item>
+        <item name="colorOutline">@color/fd_card_stroke</item>
+        <item name="colorOutlineVariant">@color/fd_divider</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+</resources>

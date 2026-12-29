@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">星辰美学</string>
+    <string name="app_subtitle">ColorOSNova · 6合1 ColorOS 16 旗舰视觉美学套件</string>
+    <string name="module_description">ColorOS 16 / Android 16 旗舰 6合1 美化套件：明暗双壁纸 · 灵动状态栏 · 曲面极光 · 毛玻璃桌面 · 灵动小白条 · 禅意锁屏（LSPosed API 102）</string>
+
+    <string name="tab_overview">总览</string>
+    <string name="tab_wallpaper">壁纸</string>
+    <string name="tab_bars">顶栏底条</string>
+    <string name="tab_auralock">光效锁屏</string>
+    <string name="tab_glass">桌面玻璃</string>
+
+    <string name="preview_dark_bg">深色底</string>
+    <string name="preview_light_bg">浅色底</string>
+</resources>

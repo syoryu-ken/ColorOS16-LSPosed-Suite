@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sun in upper-left -->
+    <path
+        android:fillColor="#E68A00"
+        android:pathData="M38,38 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <!-- Crescent moon in lower-right -->
+    <path
+        android:fillColor="#A5B4FC"
+        android:pathData="M73,62 A10,10 0 1,0 73,80 A8,8 0 1,1 73,62 Z" />
+    <!-- Subtle diagonal divider line -->
+    <path
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M24,84 L84,24" />
+</vector>

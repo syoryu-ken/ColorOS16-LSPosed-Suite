@@ -1,0 +1,2 @@
+-keep class io.github.quickflow.xposed.QuickFlowModule { *; }
+-keep class io.github.quickflow.xposed.** { *; }

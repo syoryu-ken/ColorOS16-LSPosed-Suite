@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_bg">#0E1116</color>
+    <color name="card_bg">#171B22</color>
+    <color name="card_stroke">#262C37</color>
+    <color name="sub_surface">#202631</color>
+    <color name="accent_primary">#F5A64B</color>
+    <color name="accent_primary_soft">#342615</color>
+    <color name="accent_secondary">#63C794</color>
+    <color name="status_ok_bg">#123123</color>
+    <color name="status_ok_fg">#7CE2AE</color>
+    <color name="status_warn_bg">#382811</color>
+    <color name="status_warn_fg">#FFD084</color>
+    <color name="policy_original_bg">#172B47</color>
+    <color name="policy_original_fg">#8BC2FF</color>
+    <color name="policy_paper_bg">#3A2A10</color>
+    <color name="policy_paper_fg">#FFD07A</color>
+    <color name="policy_boost_bg">#3F1E18</color>
+    <color name="policy_boost_fg">#FF9B85</color>
+    <color name="text_primary">#F5F2ED</color>
+    <color name="text_secondary">#A6A099</color>
+    <color name="divider_color">#272E3A</color>
+</resources>

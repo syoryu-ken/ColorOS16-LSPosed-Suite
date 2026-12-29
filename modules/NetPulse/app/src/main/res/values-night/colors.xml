@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="np_primary">#2EE6A8</color>
+    <color name="np_on_primary">#003828</color>
+    <color name="np_primary_container">#084F3D</color>
+    <color name="np_on_primary_container">#B8FBE4</color>
+
+    <color name="np_secondary">#FFD147</color>
+    <color name="np_on_secondary">#3A2700</color>
+    <color name="np_secondary_container">#573C00</color>
+    <color name="np_on_secondary_container">#FFEAAC</color>
+
+    <color name="np_background">#09101B</color>
+    <color name="np_surface">#111C2D</color>
+    <color name="np_surface_variant">#1B2A41</color>
+    <color name="np_outline">#2A3B55</color>
+
+    <color name="np_text_primary">#F1F5F9</color>
+    <color name="np_text_secondary">#94A3B8</color>
+
+    <color name="np_status_active_bg">#0C3B2E</color>
+    <color name="np_status_active_fg">#2EE6A8</color>
+    <color name="np_status_warn_bg">#422C06</color>
+    <color name="np_status_warn_fg">#FFD147</color>
+    <color name="np_status_inactive_bg">#1E293B</color>
+    <color name="np_status_inactive_fg">#94A3B8</color>
+
+    <color name="np_peak_fast">#2EE6A8</color>
+    <color name="np_peak_ultra">#FFD147</color>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">马达手感工坊</string>
+    <string name="app_subtitle">HapticCraft · X 轴线性马达调校引擎</string>
+    <string name="module_description">X 轴线性马达全局手感曲线调校、夜间自动柔化与系统事件触感签名引擎（LSPosed API 102）</string>
+    <string name="footer_version_fmt">HapticCraft v%1$s · LSPosed API 102 · 双作用域线性马达引擎</string>
+
+    <string name="section_status_master">全局触感总开关</string>
+    <string name="section_status_master_desc">控制全局手感曲线与系统事件触感是否生效</string>
+    <string name="btn_request_scopes">一键申请缺失作用域</string>
+
+    <string name="section_bench_title">实机马达波形试震台</string>
+    <string name="section_bench_desc">点击下方 8 组线性马达波形即时驱动真机试震，实时观察包络与峰值变化</string>
+
+    <string name="section_profiles_title">四大精选马达手感方案</string>
+    <string name="section_profiles_desc">基于非对称伽马曲线与瞬态底噪保护，重塑全局点击与系统反馈手感</string>
+
+    <string name="section_tuning_title">曲线精调与夜间柔化</string>
+    <string name="label_amplitude_scale">全局振幅增益</string>
+    <string name="label_amplitude_hint" formatted="false">30%–150%，硬件输出严格限幅在 1–255 安全区间</string>
+    <string name="label_duration_scale">脉冲利落度（时长倍率）</string>
+    <string name="label_duration_hint">0.50x 更短促清脆，1.50x 更饱满厚重；长震动自动保留原长</string>
+
+    <string name="label_quiet_hours">夜间时段自动柔化</string>
+    <string name="label_quiet_hours_desc">支持跨午夜时段（如 23:00–07:00），自动柔和桌面共鸣震动</string>
+    <string name="label_quiet_soften">夜间柔化比例</string>
+    <string name="label_bypass_alarm">跳过闹钟与来电铃声</string>
+    <string name="label_bypass_alarm_desc">保持闹钟与来电原始强震动，避免漏接重要提醒</string>
+
+    <string name="section_events_title">系统场景专属触感签名</string>
+    <string name="section_events_desc">运行于 com.android.systemui，且已做防二次缩放标记，与全局曲线无缝协同</string>
+    <string name="btn_audition">试震</string>
+
+    <string name="event_charging_title">插入充电 / 闪充连接</string>
+    <string name="event_charging_desc">电源接入与快充握手时播放双段上升轻击</string>
+    <string name="event_battery_full_title">电池充满 100%</string>
+    <string name="event_battery_full_desc">充电达到满电状态时播放温和三重轻振</string>
+    <string name="event_unlock_title">指纹 / 面部解锁成功</string>
+    <string name="event_unlock_desc">解锁进入桌面瞬间播放极短清脆微击</string>
+    <string name="event_screenshot_title">截屏完成</string>
+    <string name="event_screenshot_desc">截屏保存完成后播放机械相机快门双击</string>
+
+    <string name="section_tools_title">模块管理与诊断</string>
+    <string name="label_hide_icon">隐藏桌面应用图标</string>
+    <string name="label_hide_icon_desc">隐藏后仍可从 LSPosed 管理器模块列表点击进入</string>
+    <string name="btn_view_logs">查看运行日志</string>
+    <string name="btn_reset_defaults">恢复默认参数</string>
+</resources>

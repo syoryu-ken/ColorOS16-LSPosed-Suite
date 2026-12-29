@@ -1,0 +1,5 @@
+-keep class io.github.netpulse.xposed.NetPulseModule { *; }
+-keep class io.github.netpulse.xposed.** { *; }
+-keep class io.github.netpulse.view.** { *; }
+-keep class io.github.netpulse.model.** { *; }
+-dontwarn io.github.libxposed.**

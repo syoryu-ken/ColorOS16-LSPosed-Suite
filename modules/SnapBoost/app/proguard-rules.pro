@@ -1,0 +1,4 @@
+-keep class io.github.snapboost.xposed.SnapBoostModule { *; }
+-keep class io.github.snapboost.xposed.** { *; }
+-keep class io.github.snapboost.model.** { *; }
+-dontwarn io.github.libxposed.**

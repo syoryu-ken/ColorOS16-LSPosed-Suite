@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SnapBoost</string>
+    <string name="app_subtitle">极速截屏与分享净化</string>
+    <string name="module_description">极速截屏（自动复制剪贴板、静音快门、轻触震动）与系统分享面板黑名单净化及常用置顶（LSPosed API 102 双作用域）</string>
+
+    <!-- Status Card -->
+    <string name="status_active_title">双作用域已激活</string>
+    <string name="status_partial_title">作用域未完整勾选</string>
+    <string name="status_inactive_title">LSPosed 服务未连接</string>
+    <string name="status_inactive_desc">请在 LSPosed 管理器中启用 SnapBoost，并同时勾选「系统框架 (system)」与「系统界面 (com.android.systemui)」作用域，随后重启设备。</string>
+    <string name="status_partial_desc">部分必需作用域尚未生效，请点击下方按钮请求授权或在 LSPosed 管理器中补全勾选。</string>
+    <string name="status_active_desc">系统框架与 SystemUI Hook 就绪，所有配置通过 RemotePreferences 实时生效。</string>
+    <string name="scope_system_ok">system · 已勾选</string>
+    <string name="scope_system_missing">system · 未勾选</string>
+    <string name="scope_systemui_ok">systemui · 已勾选</string>
+    <string name="scope_systemui_missing">systemui · 未勾选</string>
+    <string name="btn_request_scopes">请求缺失作用域</string>
+    <string name="master_switch_title">启用 SnapBoost 总开关</string>
+    <string name="master_switch_subtitle">关闭后暂停全部截屏增强与分享过滤（无需重启）</string>
+
+    <!-- Screenshot Section -->
+    <string name="section_screenshot_title">极速截屏增强</string>
+    <string name="section_screenshot_scope">作用域: com.android.systemui</string>
+    <string name="pref_auto_copy_title">截屏后自动复制到剪贴板</string>
+    <string name="pref_auto_copy_desc">截屏保存后立即写入图片 URI 至系统剪贴板，聊天窗口一键粘贴</string>
+    <string name="pref_silence_shutter_title">静音截屏快门声</string>
+    <string name="pref_silence_shutter_desc">仅拦截 SHUTTER_CLICK 快门音效，不影响媒体、通话与铃声音量</string>
+    <string name="pref_haptic_tick_title">轻触震动反馈 (Haptic Tick)</string>
+    <string name="pref_haptic_tick_desc">截屏就绪并自动复制后触发一次清脆的 EFFECT_TICK 触觉反馈</string>
+    <string name="pref_auto_clean_title">临时截屏自动清理</string>
+    <string name="pref_auto_clean_dialog_title">选择临时截屏自动清理延迟</string>
+    <string name="btn_restart_systemui">重启 SystemUI (Root)</string>
+    <string name="restart_systemui_confirm_title">重启系统界面 (SystemUI)？</string>
+    <string name="restart_systemui_confirm_msg">将通过 Root 重启 com.android.systemui 以重新加载截屏 Hook，屏幕会短暂闪烁并回到锁屏。</string>
+
+    <!-- Share Sheet Section -->
+    <string name="section_share_title">系统分享面板净化</string>
+    <string name="section_share_scope">作用域: system (system_server)</string>
+    <string name="pref_share_filter_title">启用分享黑名单与置顶</string>
+    <string name="pref_share_filter_desc">仅对隐式 ACTION_SEND / SEND_MULTIPLE 生效，永久保护系统选择器</string>
+    <string name="btn_manage_share_apps">管理分享黑名单与置顶</string>
+    <string name="btn_test_share_sheet">测试系统分享面板</string>
+    <string name="test_share_chooser_title">SnapBoost 分享面板净化测试</string>
+    <string name="test_share_payload">SnapBoost 分享面板净化测试文本 — 检查黑名单应用是否已隐藏、置顶应用是否已优先展示。</string>
+
+    <!-- Diagnostics Section -->
+    <string name="section_advanced_title">高级与诊断</string>
+    <string name="pref_verbose_log_title">详细调试日志</string>
+    <string name="pref_verbose_log_desc">向 LSPosed 日志输出截屏检测与分享过滤命中详情</string>
+    <string name="pref_hide_launcher_title">在桌面隐藏应用图标</string>
+    <string name="pref_hide_launcher_desc">隐藏后仍可从 LSPosed 管理器点击模块进入设置</string>
+    <string name="action_refresh">刷新状态</string>
+    <string name="action_view_logs">诊断日志</string>
+    <string name="logs_dialog_title">SnapBoost 诊断日志</string>
+    <string name="logs_empty">暂未捕获到日志，或未授予 Root 权限。</string>
+
+    <!-- Share Manager Activity -->
+    <string name="share_manager_title">分享面板应用管理</string>
+    <string name="share_manager_search_hint">搜索应用名称或包名…</string>
+    <string name="share_manager_protected_banner">系统分享选择器 (android / intentresolver / systemui) 与 SnapBoost 受到永久保护，无法被误屏蔽。</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_blacklisted">已屏蔽</string>
+    <string name="filter_pinned">已置顶</string>
+    <string name="action_clear_rules">清空规则</string>
+    <string name="clear_rules_confirm_title">清空全部黑名单与置顶规则？</string>
+    <string name="clear_rules_confirm_msg">系统分享面板将恢复展示所有应用。</string>
+    <string name="share_manager_empty">没有匹配的可分享应用</string>
+    <string name="badge_blacklisted">已屏蔽</string>
+    <string name="content_desc_pin">置顶或取消置顶</string>
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="close">关闭</string>
+</resources>

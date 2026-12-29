@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">禅意锁屏</string>
+    <string name="app_subtitle">LockZen · 诗意一言 · 渐变时钟 · 极简净化</string>
+    <string name="module_description">专为 ColorOS 16 / Android 16 打造的禅意锁屏美化模块（LSPosed API 102）：内置古诗词与禅意一言卡片、渐变锁屏时钟与极简净化。</string>
+</resources>

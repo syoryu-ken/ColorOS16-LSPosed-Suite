@@ -1,0 +1,5 @@
+-keep class io.github.edgeaura.xposed.EdgeAuraModule { *; }
+-keep class io.github.edgeaura.xposed.** { *; }
+-keep class io.github.edgeaura.model.** { *; }
+-keep class io.github.edgeaura.render.** { *; }
+-dontwarn io.github.libxposed.**

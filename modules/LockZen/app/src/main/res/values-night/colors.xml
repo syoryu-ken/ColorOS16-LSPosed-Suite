@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed_primary">#9AC6DC</color>
+    <color name="surface_bg">#0D1117</color>
+    <color name="card_bg">#161C24</color>
+    <color name="chip_bg">#212936</color>
+    <color name="status_ok_bg">#123322</color>
+    <color name="status_ok_fg">#7CE0A8</color>
+    <color name="status_warn_bg">#3B2A0E</color>
+    <color name="status_warn_fg">#FFCC78</color>
+    <color name="text_primary">#F0F4F8</color>
+    <color name="text_secondary">#99A5B5</color>
+    <color name="divider_color">#273140</color>
+    <color name="accent_gold">#E5B974</color>
+</resources>

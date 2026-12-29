@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">灵动小白条</string>
+    <string name="module_description">LiquidNav 灵动小白条：ColorOS 16 / Android 16 手势提示条深度美化，支持极光流光、音乐律动光带、触摸光晕涟漪与 OLED 防烧屏保护（LSPosed API 102）。</string>
+    <string name="subtitle_brand">LiquidNav · ColorOS 16 / API 102</string>
+</resources>

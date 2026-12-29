@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">灵动音量大师</string>
+    <string name="app_subtitle">30/60 级细腻步进 · 分应用自动音量 · 面板速隐</string>
+    <string name="module_description">专为 ColorOS 16 / Android 16 打造的 LSPosed API 102 音量增强模块：支持 15/30/45/60 级超细腻媒体音量步进、音量键默认调媒体、分应用自动音量与离开恢复、音量面板自定义自动隐藏及高音量警告屏蔽。</string>
+
+    <string name="hero_title">实时细腻步进模拟</string>
+    <string name="hero_hint_format">当前每格步幅 %1$.1f%% · 对比原生 15 级细腻 %2$.1f 倍</string>
+
+    <string name="status_active_title">LSPosed 模块已激活</string>
+    <string name="status_inactive_title">LSPosed 模块未激活</string>
+    <string name="status_inactive_detail">请在 LSPosed 管理器中启用「灵动音量大师」，勾选「系统框架」与「系统界面」作用域后重启手机。</string>
+    <string name="scope_system_label">系统框架 (system)</string>
+    <string name="scope_systemui_label">系统界面 (SystemUI)</string>
+    <string name="scope_granted">已勾选</string>
+    <string name="scope_missing">未勾选</string>
+    <string name="btn_request_scopes">一键申请缺失作用域</string>
+    <string name="switch_master_enabled">启用灵动音量大师</string>
+
+    <string name="section_media_title">媒体音量与硬件按键</string>
+    <string name="section_media_badge">system_server</string>
+    <string name="label_step_preset">媒体音量精细级数（推荐 30 级，深夜听歌更柔顺）</string>
+    <string name="hint_step_reboot">更改步进级数会实时同步至音频服务，重启 SystemUI 或重启手机后音量条刻度将完全对齐。</string>
+    <string name="switch_force_media">音量键默认调节媒体音量</string>
+    <string name="switch_force_media_desc">日常按侧边音量键优先调媒体音量，通话、响铃与闹钟时自动保留原行为</string>
+    <string name="switch_disable_safe">解除高音量耳机警告</string>
+    <string name="switch_disable_safe_desc">屏蔽高音量弹窗提示并防止系统强制拉低蓝牙/有线耳机音量</string>
+
+    <string name="section_dialog_title">音量面板自动隐藏</string>
+    <string name="section_dialog_badge">SystemUI</string>
+    <string name="switch_dialog_timeout">自定义面板自动消失时间</string>
+    <string name="switch_dialog_timeout_desc">调节音量后更快收起浮窗，不遮挡屏幕内容（长按悬停与展开面板自动延长）</string>
+
+    <string name="section_rules_title">分应用自动音量规则</string>
+    <string name="section_rules_badge">异步无锁</string>
+    <string name="switch_app_profiles">启用分应用自动音量</string>
+    <string name="switch_app_profiles_desc">切入已配置应用时自动平滑调节媒体音量</string>
+    <string name="switch_restore_exit">离开应用后自动恢复原音量</string>
+    <string name="switch_restore_exit_desc">切回桌面或其他未配置应用时恢复进入前的基准音量</string>
+    <string name="switch_smooth_ramp">平滑渐变过渡</string>
+    <string name="switch_smooth_ramp_desc">分步缓变避免切应用时声音突然炸响或骤降</string>
+    <string name="empty_rules_hint" formatted="false">尚未配置应用规则\n例如：抖音 30% · 哔哩哔哩 45% · 微信 0%（静音防外放社死）</string>
+    <string name="btn_add_app_rule">添加应用规则</string>
+
+    <string name="section_tools_title">系统工具与诊断</string>
+    <string name="btn_restart_systemui">重启 SystemUI (Root)</string>
+    <string name="btn_view_logs">查看运行日志</string>
+    <string name="switch_hide_icon">隐藏桌面启动图标</string>
+    <string name="switch_hide_icon_desc">隐藏后仍可从 LSPosed 管理器模块列表进入本页面</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- KeyForge Hardware-Precision Light Palette -->
+    <color name="kf_primary">#2563EB</color>
+    <color name="kf_on_primary">#FFFFFF</color>
+    <color name="kf_primary_container">#DBEAFE</color>
+    <color name="kf_on_primary_container">#1E3A8A</color>
+
+    <color name="kf_secondary">#0284C7</color>
+    <color name="kf_on_secondary">#FFFFFF</color>
+    <color name="kf_secondary_container">#E0F2FE</color>
+    <color name="kf_on_secondary_container">#0C4A6E</color>
+
+    <color name="kf_tertiary">#4F46E5</color>
+    <color name="kf_on_tertiary">#FFFFFF</color>
+
+    <color name="kf_background">#F4F7FB</color>
+    <color name="kf_surface">#FFFFFF</color>
+    <color name="kf_surface_variant">#EAF0F8</color>
+    <color name="kf_on_surface">#0F172A</color>
+    <color name="kf_on_surface_variant">#475569</color>
+    <color name="kf_outline">#CBD5E1</color>
+    <color name="kf_divider">#E2E8F0</color>
+
+    <!-- Semantic status colors -->
+    <color name="kf_status_active_bg">#DCFCE7</color>
+    <color name="kf_status_active_fg">#15803D</color>
+    <color name="kf_status_warn_bg">#FEF3C7</color>
+    <color name="kf_status_warn_fg">#B45309</color>
+    <color name="kf_status_error_bg">#FEE2E2</color>
+    <color name="kf_status_error_fg">#B91C1C</color>
+    <color name="kf_status_neutral_bg">#E2E8F0</color>
+    <color name="kf_status_neutral_fg">#334155</color>
+
+    <!-- Console / interactive tester readout -->
+    <color name="kf_console_bg">#0F172A</color>
+    <color name="kf_console_border">#334155</color>
+    <color name="kf_console_fg">#E2E8F0</color>
+    <color name="kf_console_accent">#38BDF8</color>
+</resources>

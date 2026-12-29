@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">灵动状态栏</string>
+    <string name="app_subtitle">PulseBar · ColorOS 16 状态栏美化</string>
+    <string name="module_description">ColorOS 16 / Android 16 顶部极光电量条、秒级灵动时钟与状态栏图标净化模块（LSPosed API 102）</string>
+
+    <string name="preview_title">实时交互状态栏预览</string>
+    <string name="preview_hint">所见即所得 · 拖动滑块测试电量与充电流光</string>
+    <string name="preview_charging">充电流光</string>
+    <string name="preview_light_bg">浅色底</string>
+    <string name="preview_dark_bg">深色底</string>
+
+    <string name="status_connected_fmt">已连接 · %1$s %2$s (API %3$d)</string>
+    <string name="status_disconnected">LSPosed 未激活 / 未连接</string>
+    <string name="scope_ok">SystemUI 作用域已就绪 · 修改实时生效</string>
+    <string name="scope_missing">尚未授予「系统界面」作用域，请一键申请</string>
+    <string name="scope_disconnected_hint">请在 LSPosed 管理器中启用本模块并勾选「系统界面」</string>
+    <string name="btn_request_scope">申请作用域</string>
+    <string name="btn_restart_systemui">重启 SystemUI (Root)</string>
+    <string name="switch_master_enable">启用灵动状态栏总开关</string>
+
+    <string name="sec_battery_title">顶部极光电量条</string>
+    <string name="sec_battery_desc">在屏幕最顶端绘制精致渐光电量线，支持充电脉冲流光</string>
+    <string name="switch_battery_enable">显示顶部电量条</string>
+    <string name="label_preset">配色预设</string>
+    <string name="label_height">线条高度</string>
+    <string name="label_opacity">不透明度</string>
+    <string name="label_alignment">对齐方式</string>
+    <string name="align_left">靠左</string>
+    <string name="align_center">居中</string>
+    <string name="align_right">靠右</string>
+    <string name="switch_rounded_cap">圆角端点</string>
+    <string name="switch_charging_shimmer">充电脉冲流光动画</string>
+    <string name="switch_hide_full">满电 (100%) 时自动隐藏</string>
+    <string name="switch_hide_fullscreen">全屏沉浸模式下自动隐藏</string>
+
+    <string name="sec_clock_title">状态栏时间美化</string>
+    <string name="sec_clock_desc">精准秒数显示、星期日期与等宽防抖动排版</string>
+    <string name="switch_clock_enable">启用时间美化</string>
+    <string name="switch_clock_seconds">显示秒数 (HH:mm:ss)</string>
+    <string name="switch_clock_seconds_sub">息屏自动休眠零唤醒，亮屏精准对齐整秒</string>
+    <string name="switch_clock_weekday">显示中文星期 (周日)</string>
+    <string name="switch_clock_date">显示日期 (12/27)</string>
+    <string name="switch_clock_bold">时钟字体加粗</string>
+    <string name="switch_clock_tnum">等宽数字防抖动 (tnum)</string>
+    <string name="label_clock_scale">字体缩放</string>
+    <string name="label_clock_prefix">自定义前缀（可选，最多 12 字）</string>
+    <string name="hint_clock_prefix">如 ⚡ / ✦ / 一加，留空则不显示</string>
+
+    <string name="sec_declutter_title">状态栏图标极简净化</string>
+    <string name="sec_declutter_desc">选择性隐藏 ColorOS 冗余状态图标，切换后实时生效</string>
+
+    <string name="sec_system_title">模块管理与诊断</string>
+    <string name="switch_hide_launcher">隐藏桌面应用图标</string>
+    <string name="switch_hide_launcher_sub">隐藏后仍可从 LSPosed 管理器 → 模块设置打开</string>
+    <string name="btn_view_logs">查看诊断日志 (Root)</string>
+    <string name="btn_reset_defaults">恢复默认配置</string>
+</resources>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">息屏美学工坊</string>
+    <string name="app_subtitle">AodCraft · OnePlus / ColorOS 息屏增强</string>
+    <string name="xposed_description">息屏美学工坊：自定义 AOD 霓虹微件、电池温度、日夜亮度排程、夜间自动静默与 OLED 5 分钟防烧屏位移（LSPosed API 102）</string>
+
+    <!-- Status Card -->
+    <string name="status_checking">正在检测 LSPosed 服务…</string>
+    <string name="status_active_scoped">模块已激活 · SystemUI 作用域已就绪</string>
+    <string name="status_active_unscoped">模块已激活 · 缺少 SystemUI 作用域</string>
+    <string name="status_inactive">未检测到 LSPosed 绑定（本地预览模式）</string>
+    <string name="status_detail_framework">框架：%1$s %2$s (API %3$d) · 配置已同步至 RemotePreferences</string>
+    <string name="status_detail_inactive">请在 LSPosed 管理器中启用本模块并勾选「系统界面 (com.android.systemui)」，所有修改已先保存在本地。</string>
+    <string name="status_detail_unscoped">框架：%1$s %2$s · 点击下方按钮一键申请系统界面作用域。</string>
+    <string name="action_request_scope">申请 SystemUI 作用域</string>
+    <string name="switch_master_title">启用息屏美学工坊</string>
+    <string name="switch_master_desc">总开关；关闭后立即恢复系统原生息屏行为</string>
+
+    <!-- Live OLED Preview Card -->
+    <string name="section_preview_title">纯黑 OLED 息屏实时预览</string>
+    <string name="preview_badge_day">日间 · %1$d%%</string>
+    <string name="preview_badge_night">夜间 · %1$d%%</string>
+    <string name="preview_badge_paused">夜间静默 · 息屏已暂停</string>
+    <string name="preview_paused_hint">夜间静默时段内自动关闭息屏显示</string>
+    <string name="preview_mode_day">日间预览</string>
+    <string name="preview_mode_night">夜间预览</string>
+    <string name="preview_toggle_charging">模拟充电</string>
+    <string name="preview_step_shift">+5分位移</string>
+    <string name="preview_shift_label">防烧屏偏移：%1$s</string>
+    <string name="preview_shift_disabled">防烧屏偏移：已关闭 (0, 0)</string>
+
+    <!-- Widget & Aesthetics Card -->
+    <string name="section_widget_title">息屏微件与配色美学</string>
+    <string name="switch_widget_title">显示息屏美学微件</string>
+    <string name="switch_widget_desc">仅在 Doze 息屏状态下注入，亮屏瞬间自动隐藏</string>
+    <string name="label_palette">OLED 霓虹配色方案</string>
+    <string name="label_signature">自定义息屏签名（最多 42 字）</string>
+    <string name="hint_signature">例如：OnePlus · 息屏美学</string>
+    <string name="switch_battery_temp_title">电量与电池温度遥测</string>
+    <string name="switch_battery_temp_desc">实时展示电量百分比与 °C 电池温度</string>
+    <string name="switch_weekday_title">中文星期标签</string>
+    <string name="switch_weekday_desc">与遥测信息同行显示（如：周一 ~ 周日）</string>
+    <string name="switch_charging_bar_title">极细光环与充电进度条</string>
+    <string name="switch_charging_bar_desc">低像素占空比渐变进度条与微型充电圆环</string>
+    <string name="switch_notif_tint_title">保留彩色通知图标</string>
+    <string name="switch_notif_tint_desc">阻止 Doze 息屏将通知图标强制转为灰白单色</string>
+    <string name="switch_burn_in_title">OLED 5 分钟防烧屏像素位移</string>
+    <string name="switch_burn_in_desc">基于 R2 低差异序列在安全矩形内平滑轮换像素</string>
+    <string name="label_vertical_bias">微件纵向位置</string>
+    <string name="format_percent">%1$d%%</string>
+
+    <!-- Schedule & Brightness Card -->
+    <string name="section_schedule_title">日夜亮度与静默排程</string>
+    <string name="switch_brightness_title">接管息屏亮度下限</string>
+    <string name="switch_brightness_desc">覆盖 AOSP / ColorOS Doze 亮度曲线，夜间不刺眼</string>
+    <string name="label_day_brightness">日间息屏亮度</string>
+    <string name="label_night_brightness">夜间息屏亮度</string>
+    <string name="label_night_window">夜间时段设置</string>
+    <string name="label_night_start">开始时间</string>
+    <string name="label_night_end">结束时间</string>
+    <string name="schedule_summary_cross_midnight">跨午夜时段：%1$s → 次日 %2$s · 当前：%3$s</string>
+    <string name="schedule_summary_same_day">当日时段：%1$s → %2$s · 当前：%3$s</string>
+    <string name="schedule_summary_empty">时段起止相同（夜间规则未激活）</string>
+    <string name="period_day">日间</string>
+    <string name="period_night">夜间</string>
+    <string name="switch_auto_pause_title">夜间时段自动暂停息屏</string>
+    <string name="switch_auto_pause_desc">在夜间时段拦截 Doze 唤醒脉冲并将屏幕置为 OFF</string>
+
+    <!-- Tools & Diagnostics Card -->
+    <string name="section_tools_title">系统工具与诊断</string>
+    <string name="action_restart_systemui">重启 SystemUI</string>
+    <string name="action_view_logs">查看模块日志</string>
+    <string name="action_reset_defaults">恢复默认</string>
+    <string name="dialog_restart_title">重启系统界面 (SystemUI)</string>
+    <string name="dialog_restart_message">将通过 Root 权限重启 com.android.systemui，屏幕会短暂黑屏约 2 秒以重新加载最新 Hook，是否继续？</string>
+    <string name="dialog_reset_title">恢复默认配置</string>
+    <string name="dialog_reset_message">将所有配色、签名、日夜亮度及开关重置为默认推荐值？</string>
+    <string name="dialog_logs_title">AodCraft 运行诊断与日志</string>
+    <string name="dialog_confirm">确认</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_close">关闭</string>
+    <string name="toast_scope_requested">已向 LSPosed 请求 com.android.systemui 作用域</string>
+    <string name="toast_scope_failed">请求作用域失败：%1$s</string>
+    <string name="toast_systemui_restarted">已发送 SystemUI 重启指令</string>
+    <string name="toast_root_required">需要 Root (su) 权限才能执行此操作</string>
+    <string name="toast_reset_done">已恢复默认息屏美学配置</string>
+    <string name="footer_version">AodCraft v%1$s · LSPosed API 102 · 纯黑 OLED 工艺</string>
+</resources>

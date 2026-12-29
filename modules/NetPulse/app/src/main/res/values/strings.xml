@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NetPulse 灵动网速</string>
+    <string name="app_subtitle">LSPosed API 102 · 状态栏灵动双行网速</string>
+    <string name="module_description">状态栏实时灵动双行/单行网速指示器，支持深浅自适应、阈值自动隐藏与峰值高亮（LSPosed API 102）</string>
+
+    <!-- Status card -->
+    <string name="status_active_title">模块已激活 · 实时热同步中</string>
+    <string name="status_active_detail">%1$s %2$s (API %3$d) · SystemUI 作用域已就绪</string>
+    <string name="status_scope_missing_title">缺少 SystemUI 作用域</string>
+    <string name="status_scope_missing_detail">服务已连接 (%1$s API %2$d)，但尚未勾选系统界面 (com.android.systemui)</string>
+    <string name="status_inactive_title">LSPosed 服务未连接</string>
+    <string name="status_inactive_detail">请在 LSPosed 管理器中启用 NetPulse 并勾选系统界面，配置仍可本地预览并保存</string>
+    <string name="btn_request_scope">申请作用域</string>
+    <string name="btn_restart_systemui">重启 SystemUI</string>
+
+    <!-- Live preview card -->
+    <string name="section_preview">状态栏实时预览</string>
+    <string name="preview_bar_dark">深色栏</string>
+    <string name="preview_bar_light">浅色栏</string>
+    <string name="preview_mock_clock">12:30</string>
+    <string name="preview_mock_battery">86%</string>
+    <string name="preview_slider_label">网速模拟器 (0 KB/s → 85 MB/s)</string>
+    <string name="preview_tier_normal">常规</string>
+    <string name="preview_tier_fast">高速 &gt;1M</string>
+    <string name="preview_tier_ultra">极速 &gt;10M</string>
+    <string name="preview_autohide_badge">已触发自动隐藏</string>
+    <string name="preview_disabled_badge">模块已关闭</string>
+    <string name="preset_idle">静默 0</string>
+    <string name="preset_low">低速 5K</string>
+    <string name="preset_fast">流畅 2.4M</string>
+    <string name="preset_ultra">满速 45M</string>
+    <string name="preset_max">巅峰 85M</string>
+
+    <!-- Master switch -->
+    <string name="switch_master_title">启用状态栏网速</string>
+    <string name="switch_master_desc">修改配置后通过 RemotePreferences 立即热生效，无需重启手机</string>
+
+    <!-- Display & layout -->
+    <string name="section_layout">显示模式与位置</string>
+    <string name="label_display_mode">排布样式</string>
+    <string name="mode_dual">双行上下</string>
+    <string name="mode_single">单行总计</string>
+
+    <string name="label_bar_position">状态栏位置</string>
+    <string name="pos_left">左侧时钟旁</string>
+    <string name="pos_center_right">中右图标前</string>
+    <string name="pos_right">右侧信号旁</string>
+
+    <string name="label_refresh_interval">刷新频率</string>
+    <string name="refresh_fast">0.5s 极速</string>
+    <string name="refresh_normal">1.0s 标准</string>
+    <string name="refresh_eco">2.0s 省电</string>
+
+    <string name="label_hide_threshold">空闲自动隐藏</string>
+    <string name="threshold_always">始终显示</string>
+    <string name="threshold_1k">&lt; 1 KB/s</string>
+    <string name="threshold_10k">&lt; 10 KB/s</string>
+
+    <!-- Typography -->
+    <string name="section_typography">字号与间距</string>
+    <string name="label_font_size">字号大小</string>
+    <string name="label_margin">水平留白间距</string>
+    <string name="value_sp_fmt">%.1f sp</string>
+    <string name="value_dp_fmt">%d dp</string>
+
+    <!-- Style toggles -->
+    <string name="section_style">外观与系统集成</string>
+    <string name="switch_peak_color_title">峰值速度动态高亮</string>
+    <string name="switch_peak_color_desc">&gt;1 MB/s 碧青色，&gt;10 MB/s 琥珀金，自动适配深浅状态栏</string>
+    <string name="switch_bold_title">粗体等宽数字</string>
+    <string name="switch_bold_desc">启用 tabular numerals 粗体排版，网速波动不抖动</string>
+    <string name="switch_arrows_title">显示方向矢量箭头</string>
+    <string name="switch_arrows_desc">在数值左侧绘制锐利 ▲ 上传 / ▼ 下载矢量图标</string>
+    <string name="switch_swap_title">交换上下行顺序</string>
+    <string name="switch_swap_desc">默认上行在上、下载在下；开启后下载置顶（仅双行模式）</string>
+    <string name="switch_hide_system_title">隐藏系统自带网速</string>
+    <string name="switch_hide_system_desc">尝试隐藏 ROM 原生网速视图，避免状态栏重复显示</string>
+    <string name="switch_launcher_icon_title">隐藏桌面启动图标</string>
+    <string name="switch_launcher_icon_desc">隐藏后仍可随时从 LSPosed 管理器模块列表进入设置</string>
+
+    <!-- Actions & dialogs -->
+    <string name="btn_reset_defaults">恢复默认配置</string>
+    <string name="dialog_restart_title">重启系统界面 (SystemUI)？</string>
+    <string name="dialog_restart_msg">需要 Root 权限。屏幕会短暂闪烁并回到锁屏，适合首次激活模块或刷新状态栏缓存。</string>
+    <string name="dialog_confirm">确认</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="toast_scope_approved">SystemUI 作用域已授权</string>
+    <string name="toast_scope_failed">作用域申请失败：%1$s</string>
+    <string name="toast_restart_ok">已触发 SystemUI 重启</string>
+    <string name="toast_restart_fail">重启失败（需要 Root 权限）：%1$s</string>
+    <string name="toast_reset_done">已恢复默认配置</string>
+    <string name="footer_version">NetPulse v%1$s · LSPosed API 102 · Pure Framework Hook</string>
+</resources>

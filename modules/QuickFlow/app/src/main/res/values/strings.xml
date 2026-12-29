@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">灵犀效率</string>
+    <string name="app_subtitle">QuickFlow · ColorOS 16 全能效率套件</string>
+    <string name="module_description">专为 ColorOS 16 / Android 16 打造的一站式日常效率与盲操增强 LSPosed API 102 模块：息屏音量键切歌/手电筒、状态栏双击息屏/横滑调亮/长按快捷动作、解锁截屏黑屏与全应用分屏小窗、剪贴板静默与短语库、清爽通知净化及原生控制中心磁贴。</string>
+
+    <string name="nav_overview">总览</string>
+    <string name="nav_gesture">手势盲操</string>
+    <string name="nav_window_zen">窗口净化</string>
+    <string name="nav_tools">效率工具</string>
+
+    <string name="tile_caffeine_label">咖啡因常亮</string>
+    <string name="tile_power_label">高级重启</string>
+    <string name="caffeine_channel_name">咖啡因常亮状态</string>
+    <string name="caffeine_channel_desc">控制中心咖啡因常亮倒计时通知</string>
+
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_confirm_execute">确认执行</string>
+    <string name="action_turn_off">立即关闭</string>
+    <string name="action_copy">复制</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_clear">清空</string>
+</resources>

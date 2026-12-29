@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed_primary">#64DFDF</color>
+    <color name="surface_bg">#0C0F16</color>
+    <color name="card_bg">#161B26</color>
+    <color name="card_stroke">#262E3F</color>
+    <color name="status_ok_bg">#113325</color>
+    <color name="status_ok_fg">#6EE7B7</color>
+    <color name="status_warn_bg">#3A290D</color>
+    <color name="status_warn_fg">#FCD34D</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="divider_color">#252D3D</color>
+    <color name="phone_bezel_outer">#262D3D</color>
+    <color name="phone_screen_bg">#05070D</color>
+    <color name="accent_cyan">#38BDF8</color>
+</resources>

@@ -1,0 +1,3 @@
+-keep class io.github.lockzen.xposed.LockZenModule { *; }
+-keep class io.github.lockzen.xposed.** { *; }
+-dontwarn io.github.libxposed.**

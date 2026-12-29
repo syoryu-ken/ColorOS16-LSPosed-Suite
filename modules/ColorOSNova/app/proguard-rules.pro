@@ -1,0 +1,6 @@
+-keep class io.github.colorosnova.xposed.NovaModule { *; }
+-keep class io.github.colorosnova.xposed.** { *; }
+-keep class io.github.colorosnova.core.** { *; }
+-keep class io.github.colorosnova.model.** { *; }
+-keep class io.github.colorosnova.render.** { *; }
+-dontwarn io.github.libxposed.**

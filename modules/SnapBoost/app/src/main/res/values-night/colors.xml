@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#6CDCC6</color>
+    <color name="brand_on_primary">#00382E</color>
+    <color name="brand_primary_container">#0A5044</color>
+    <color name="brand_on_primary_container">#B9F3E6</color>
+    <color name="brand_secondary">#A6CEC5</color>
+    <color name="brand_on_secondary">#14352F</color>
+    <color name="brand_secondary_container">#274B44</color>
+    <color name="brand_on_secondary_container">#D1EFE8</color>
+
+    <color name="surface_bg">#0E1413</color>
+    <color name="surface_card">#17201E</color>
+    <color name="surface_variant">#202C29</color>
+    <color name="text_primary">#E6F0ED</color>
+    <color name="text_secondary">#9DB0AA</color>
+    <color name="divider_subtle">#2A3834</color>
+
+    <color name="status_active_bg">#12352C</color>
+    <color name="status_active_fg">#73E5CC</color>
+    <color name="status_active_stroke">#236151</color>
+
+    <color name="status_warn_bg">#362812</color>
+    <color name="status_warn_fg">#FFCC7A</color>
+    <color name="status_warn_stroke">#6B4D1C</color>
+
+    <color name="status_inactive_bg">#3A1B1B</color>
+    <color name="status_inactive_fg">#F5A39E</color>
+    <color name="status_inactive_stroke">#6E2E2B</color>
+
+    <color name="badge_pin_bg">#153B32</color>
+    <color name="badge_pin_fg">#73E5CC</color>
+    <color name="badge_block_bg">#3D1D1D</color>
+    <color name="badge_block_fg">#F5A39E</color>
+</resources>

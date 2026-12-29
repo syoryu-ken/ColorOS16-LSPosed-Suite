@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KeyForge" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/kf_primary</item>
+        <item name="colorOnPrimary">@color/kf_on_primary</item>
+        <item name="colorPrimaryContainer">@color/kf_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/kf_on_primary_container</item>
+        <item name="colorSecondary">@color/kf_secondary</item>
+        <item name="colorOnSecondary">@color/kf_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/kf_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/kf_on_secondary_container</item>
+        <item name="colorTertiary">@color/kf_tertiary</item>
+        <item name="colorOnTertiary">@color/kf_on_tertiary</item>
+        <item name="android:colorBackground">@color/kf_background</item>
+        <item name="colorSurface">@color/kf_surface</item>
+        <item name="colorSurfaceVariant">@color/kf_surface_variant</item>
+        <item name="colorOnSurface">@color/kf_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/kf_on_surface_variant</item>
+        <item name="colorOutline">@color/kf_outline</item>
+        <item name="android:statusBarColor">@color/kf_background</item>
+        <item name="android:navigationBarColor">@color/kf_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

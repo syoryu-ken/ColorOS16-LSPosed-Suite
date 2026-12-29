@@ -1,0 +1,4 @@
+-keep class io.github.glassdock.xposed.GlassDockModule { *; }
+-keep class io.github.glassdock.xposed.** { *; }
+-keep class io.github.glassdock.model.** { *; }
+-dontwarn io.github.libxposed.**

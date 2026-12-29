@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScreenTone 护眼</string>
+    <string name="module_description">LSPosed API 102 护眼色温与分应用显示策略模块：支持防黑屏安全上限 75% 的硬件级极暗暖色滤镜、5 款护眼预设、跨午夜自动夜间计划、控制中心快捷磁贴与分应用原彩/纸质/高亮策略。</string>
+    <string name="qs_tile_label">极暗护眼</string>
+    <string name="toolbar_title">ScreenTone</string>
+    <string name="toolbar_subtitle">护眼色温与显示策略 · API 102</string>
+</resources>

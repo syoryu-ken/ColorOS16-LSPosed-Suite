@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EdgeAura 曲面极光</string>
+    <string name="module_description">ColorOS 16 / Android 16 曲面极光通知与充电流光灯效模块（LSPosed API 102 · SystemUI）</string>
+    <string name="toolbar_title">EdgeAura · 曲面极光</string>
+    <string name="toolbar_subtitle">ColorOS 16 屏幕边缘流光引擎</string>
+
+    <string name="status_connected">已激活 · %1$s %2$s (API %3$d)</string>
+    <string name="status_disconnected">未激活 · 等待 LSPosed 连接</string>
+    <string name="scope_granted">作用域已就绪：com.android.systemui</string>
+    <string name="scope_missing">缺少作用域：请在 LSPosed 中勾选「系统界面」</string>
+    <string name="scope_unknown">请先在 LSPosed 管理器中启用 EdgeAura 并勾选系统界面，然后重启 SystemUI</string>
+
+    <string name="btn_request_scope">申请 SystemUI 作用域</string>
+    <string name="btn_test_notify">试播系统通知灯效</string>
+    <string name="btn_test_charge">试播 100W 充电灯效</string>
+    <string name="btn_test_wechat">试播微信绿</string>
+    <string name="btn_test_bili">试播 B站粉</string>
+    <string name="btn_restart_systemui">重启 SystemUI (Root)</string>
+    <string name="btn_reset_defaults">恢复默认参数</string>
+    <string name="btn_view_logcat">查看运行日志 (Logcat)</string>
+
+    <string name="section_preview">实时曲面灯效预览</string>
+    <string name="section_switches">功能开关</string>
+    <string name="section_style">灯效样式</string>
+    <string name="section_theme">配色方案与智能着色</string>
+    <string name="section_tuning">参数微调</string>
+    <string name="section_advanced">高级与诊断</string>
+
+    <string name="switch_master_title">总开关</string>
+    <string name="switch_master_desc">全局启用或暂停 SystemUI 曲面边缘流光灯效</string>
+    <string name="switch_notify_title">通知曲面灯效</string>
+    <string name="switch_notify_desc">新通知到达时沿屏幕圆角点亮动态极光，播完自动休眠零耗电</string>
+    <string name="switch_charge_title">充电涌动光效</string>
+    <string name="switch_charge_desc">接入充电器时按当前电量自动播放底部涌动流光</string>
+    <string name="switch_per_app_title">按 App 自动匹配主题色</string>
+    <string name="switch_per_app_desc">自动识别微信、QQ、B站、微博、支付宝、抖音、淘宝、网易云、Telegram、Discord 专属品牌色</string>
+    <string name="switch_ignore_silent_title">忽略常驻 / 静默通知</string>
+    <string name="switch_ignore_silent_desc">自动过滤前台服务、下载进度、常驻通知及低优先级静默消息</string>
+    <string name="switch_hide_icon_title">隐藏桌面图标</string>
+    <string name="switch_hide_icon_desc">隐藏后仍可从 LSPosed 管理器模块列表直接进入设置</string>
+</resources>

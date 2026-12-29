@@ -1,0 +1,4 @@
+-keep class io.github.keyforge.xposed.KeyForgeModule { *; }
+-keep class io.github.keyforge.xposed.** { *; }
+-keep class io.github.keyforge.model.** { *; }
+-dontwarn io.github.libxposed.**
